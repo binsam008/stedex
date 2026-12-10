@@ -1,9 +1,10 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState } from 'react';
 import {
   motion,
   useScroll,
   useTransform,
   useSpring,
+  useMotionValueEvent,
   useReducedMotion,
 } from 'framer-motion';
 import {
@@ -11,215 +12,246 @@ import {
   Warehouse,
   Truck,
   PackageCheck,
-  ShieldCheck,
-  Clock,
-  MessageSquare,
-  SlidersHorizontal,
+  ArrowUpRight,
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
-const TOP_CORRIDOR_CARDS = [
+const STAGES = [
   {
     num: '01',
-    title: 'Origin Pickup & Manifest',
-    detail: 'Scheduled collection at factory gates & docks across Bangalore.',
+    tag: 'Origin Dispatch',
+    title: 'Origin Pickup & Manifest Verification',
+    detail:
+      'Scheduled fleet arrival at your factory gate, warehouse bay, or storefront across Bangalore—verifying consignment paperwork and securing cargo before departure.',
+    highlights: ['Doorstep Bay Collection', 'Digital Manifest Check'],
     icon: Package,
+    surface: 'bg-white',
   },
   {
     num: '02',
-    title: 'Hub Consolidation',
-    detail: 'Clean palletized staging and route-ready cargo sorting.',
+    tag: 'Hub Processing',
+    title: 'Hub Consolidation & Smart Staging',
+    detail:
+      'Clean palletized handling and systematic sorting at organized transit bays so every shipment is grouped accurately for its regional or interstate corridor.',
+    highlights: ['Palletized Staging', 'Route-Ready Sorting'],
     icon: Warehouse,
+    surface: 'bg-[#F2F8FC]',
   },
   {
     num: '03',
-    title: 'Line-Haul Corridors',
-    detail: 'Dedicated FTL & PTL movement across Karnataka & India.',
+    tag: 'Line-Haul',
+    title: 'Line-Haul Highway Corridors',
+    detail:
+      'Disciplined full-truckload (FTL) and part-truckload (PTL) transit across Karnataka and national lanes—built around realistic windows and protected cargo handling.',
+    highlights: ['FTL & PTL Capacity', 'Weather-Safe Containers'],
     icon: Truck,
+    surface: 'bg-white',
   },
   {
     num: '04',
-    title: 'Last-Mile Handover',
-    detail: 'Punctual urban distribution with verified proof of delivery.',
+    tag: 'Final Stretch',
+    title: 'Last-Mile Commercial Handover',
+    detail:
+      'Agile urban delivery vehicles navigate business parks, retail outlets, and industrial receivers cleanly—completing the journey with verified proof of delivery.',
+    highlights: ['Scheduled Time Slots', 'Verified Handover'],
     icon: PackageCheck,
+    surface: 'bg-[#F2F8FC]',
   },
 ];
 
-const BOTTOM_CORRIDOR_CARDS = [
-  {
-    num: '05',
-    title: 'Protected Transit',
-    detail: 'Structured loading checks and weather-safe cargo handling.',
-    icon: ShieldCheck,
-  },
-  {
-    num: '06',
-    title: 'Predictable Windows',
-    detail: 'Disciplined route timing aligned with your operations.',
-    icon: Clock,
-  },
-  {
-    num: '07',
-    title: 'Milestone Visibility',
-    detail: 'Direct status updates from your dedicated coordinator.',
-    icon: MessageSquare,
-  },
-  {
-    num: '08',
-    title: 'Custom Fleet Routing',
-    detail: 'Recurring milk-runs and bespoke B2B lane architecture.',
-    icon: SlidersHorizontal,
-  },
-];
-
-function CorridorCard({ item, accent = false }) {
+function StackingStageCard({ item, index, total, scrollYProgress, shouldReduceMotion }) {
   const Icon = item.icon;
+
+  // Each card gently scales down as subsequent cards stack over it
+  const startScaleAt = index / total;
+  const targetScale = 1 - (total - 1 - index) * 0.035;
+  const scale = useTransform(
+    scrollYProgress,
+    [startScaleAt, 1],
+    [1, targetScale]
+  );
+
+  // Sticky top offset staggers slightly so stacked card tops remain visible
+  const stickyTopPx = 104 + index * 18;
+
   return (
     <div
-      className={`w-[248px] sm:w-[320px] shrink-0 rounded-xl border p-5 sm:p-6 transition-colors duration-200 ${
-        accent
-          ? 'bg-[#F2F8FC]/75 border-[#B0D8EB]/70'
-          : 'bg-white border-[#172B3A]/10'
-      }`}
+      className={shouldReduceMotion ? '' : 'lg:sticky'}
+      style={shouldReduceMotion ? undefined : { top: `${stickyTopPx}px` }}
     >
-      <div className="mb-4 flex items-center justify-between">
-        <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-white text-[#FF641C] border border-[#B0D8EB]/65">
-          <Icon className="h-4.5 w-4.5" aria-hidden="true" />
+      <motion.div
+        style={shouldReduceMotion ? undefined : { scale }}
+        initial={shouldReduceMotion ? false : { opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.25 }}
+        transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+        className={`rounded-2xl border border-[#172B3A]/12 p-6 sm:p-8 shadow-[0_18px_45px_-22px_rgba(23,43,58,0.18)] ${item.surface}`}
+      >
+        <div className="mb-5 flex items-center justify-between border-b border-[#172B3A]/8 pb-4">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-[#FF641C] border border-[#B0D8EB]/70 shadow-xs">
+              <Icon className="h-5 w-5" aria-hidden="true" />
+            </div>
+            <div>
+              <span className="block text-[11px] font-bold uppercase tracking-[0.16em] text-[#FF641C]">
+                Stage {item.num}
+              </span>
+              <span className="text-xs font-medium text-[#687783]">
+                {item.tag}
+              </span>
+            </div>
+          </div>
+
+          <span className="text-2xl font-bold tracking-tight text-[#172B3A]/15 tabular-nums">
+            {item.num}
+          </span>
         </div>
-        <span className="text-xs font-semibold tracking-widest text-[#687783]/70 tabular-nums">
-          {item.num}
-        </span>
-      </div>
-      <h3 className="text-base font-bold text-[#172B3A] mb-1.5">
-        {item.title}
-      </h3>
-      <p className="text-xs sm:text-sm leading-relaxed text-[#687783]">
-        {item.detail}
-      </p>
+
+        <h3 className="text-xl sm:text-2xl font-bold text-[#172B3A] mb-3">
+          {item.title}
+        </h3>
+
+        <p className="text-sm sm:text-base leading-relaxed text-[#687783] mb-6">
+          {item.detail}
+        </p>
+
+        <div className="flex flex-wrap items-center gap-2.5 pt-2">
+          {item.highlights.map((h) => (
+            <span
+              key={h}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[#172B3A]/10 bg-white px-3 py-1.5 text-xs font-semibold text-[#172B3A]"
+            >
+              <span className="h-1.5 w-1.5 rounded-full bg-[#FF641C]" />
+              {h}
+            </span>
+          ))}
+        </div>
+      </motion.div>
     </div>
   );
 }
 
 export default function ScrollCorridorSection() {
-  const sectionRef = useRef(null);
+  const containerRef = useRef(null);
   const shouldReduceMotion = useReducedMotion();
+  const [activeStage, setActiveStage] = useState(0);
 
   const { scrollYProgress } = useScroll({
-    target: sectionRef,
-    offset: ['start end', 'end start'],
+    target: containerRef,
+    offset: ['start 25%', 'end 80%'],
   });
 
   const smoothProgress = useSpring(scrollYProgress, {
-    stiffness: 95,
-    damping: 26,
+    stiffness: 110,
+    damping: 24,
     restDelta: 0.001,
   });
 
-  // Opposite horizontal scroll-driven glide for the two operational lanes
-  const topRowX = useTransform(smoothProgress, [0, 1], ['6%', '-18%']);
-  const bottomRowX = useTransform(smoothProgress, [0, 1], ['-18%', '6%']);
+  const progressWidth = useTransform(smoothProgress, [0, 1], ['12%', '100%']);
 
-  // Horizontal highway progress bar & minimalist truck glide
-  const lineScaleX = useTransform(smoothProgress, [0.12, 0.88], [0, 1]);
-  const truckLeft = useTransform(smoothProgress, [0.12, 0.88], ['3%', '91%']);
+  useMotionValueEvent(smoothProgress, 'change', (latest) => {
+    const idx = Math.min(
+      STAGES.length - 1,
+      Math.max(0, Math.floor(latest * STAGES.length))
+    );
+    setActiveStage(idx);
+  });
 
   return (
     <section
-      ref={sectionRef}
-      aria-label="STEDEX Corridor Velocity"
-      className="relative overflow-hidden bg-white py-20 sm:py-24 border-b border-[#172B3A]/8"
+      ref={containerRef}
+      aria-label="STEDEX Corridor Operations"
+      className="relative bg-white py-20 sm:py-28 border-b border-[#172B3A]/8"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mb-12">
-        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-2xl space-y-2.5">
-            <div className="flex items-center gap-3">
-              <span className="h-[2px] w-7 bg-[#FF641C]" />
-              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FF641C]">
-                Corridor Velocity
-              </span>
-            </div>
-            <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
-              Seamless Movement Across Every Stage.
-            </h2>
-          </div>
-          <p className="max-w-md text-sm text-[#687783]">
-            Every operational step—from loading dock to interstate lane—works in sync as your cargo travels forward.
-          </p>
-        </div>
-      </div>
-
-      {/* Scroll-Driven Dual Horizontal Lanes + Center Highway Line */}
-      <div className="space-y-6">
-        {/* Top Lane (glides left on scroll) */}
-        <div className="overflow-hidden">
-          <motion.div
-            style={shouldReduceMotion ? undefined : { x: topRowX }}
-            className="flex gap-4 sm:gap-5 px-4 sm:px-8 w-max"
-          >
-            {TOP_CORRIDOR_CARDS.map((card, i) => (
-              <CorridorCard key={card.num} item={card} accent={i % 2 === 1} />
-            ))}
-            {/* Repeat first two softly for wide ultrawide screens */}
-            {TOP_CORRIDOR_CARDS.slice(0, 2).map((card, i) => (
-              <CorridorCard
-                key={`dup-top-${card.num}`}
-                item={card}
-                accent={i % 2 === 1}
-              />
-            ))}
-          </motion.div>
-        </div>
-
-        {/* Center Scroll-Driven Highway Baseline + Gliding Minimal Truck */}
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3">
-          <div className="relative h-9 flex items-center">
-            {/* Powder Blue Full Track */}
-            <div className="h-[3px] w-full rounded-full bg-[#B0D8EB]/60 overflow-hidden">
-              <motion.div
-                style={
-                  shouldReduceMotion
-                    ? { scaleX: 1 }
-                    : { scaleX: lineScaleX, transformOrigin: 'left center' }
-                }
-                className="h-full w-full bg-[#FF641C]"
-              />
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16 items-start">
+          {/* Left Sticky Editorial Column */}
+          <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-6">
+            <div className="space-y-3">
+              <div className="flex items-center gap-3">
+                <span className="h-[2px] w-7 bg-[#FF641C]" />
+                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FF641C]">
+                  Operational Flow
+                </span>
+              </div>
+              <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl lg:leading-[1.15]">
+                Seamless Movement Across Every Stage.
+              </h2>
+              <p className="text-sm sm:text-base leading-relaxed text-[#687783]">
+                Every operational step—from loading dock to interstate highway—works in sync so your cargo arrives intact and on schedule.
+              </p>
             </div>
 
-            {/* Minimal Side-Profile STEDEX Truck Gliding Along Track */}
-            <motion.div
-              style={shouldReduceMotion ? { left: '50%' } : { left: truckLeft }}
-              aria-hidden="true"
-              className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 flex items-center justify-center rounded-full bg-white px-2 py-1 border border-[#172B3A]/12 shadow-sm"
-            >
-              <svg width="36" height="18" viewBox="0 0 48 24" fill="none">
-                <rect x="2" y="4" width="26" height="14" rx="2" fill="#FFFFFF" stroke="#172B3A" strokeWidth="1.8" />
-                <rect x="4" y="13" width="22" height="3.5" fill="#B0D8EB" />
-                <rect x="6" y="7" width="12" height="2.5" rx="1.2" fill="#FF641C" />
-                <path d="M28 7 H37 L42 12 V18 H28 V7 Z" fill="#FFFFFF" stroke="#172B3A" strokeWidth="1.8" strokeLinejoin="round" />
-                <path d="M31 9.5 H36 L39 12.5 H31 V9.5 Z" fill="#B0D8EB" />
-                <circle cx="10" cy="19" r="3" fill="#172B3A" />
-                <circle cx="36" cy="19" r="3" fill="#172B3A" />
-              </svg>
-            </motion.div>
-          </div>
-        </div>
+            {/* Live Scroll-Coupled Progress Meter */}
+            <div className="rounded-2xl border border-[#172B3A]/10 bg-[#F2F8FC]/65 p-5 space-y-4">
+              <div className="flex items-center justify-between text-xs font-semibold">
+                <span className="uppercase tracking-wider text-[#687783]">
+                  Active Stage
+                </span>
+                <span className="text-[#FF641C] tabular-nums">
+                  {STAGES[activeStage].num} / 0{STAGES.length}
+                </span>
+              </div>
 
-        {/* Bottom Lane (glides right on scroll) */}
-        <div className="overflow-hidden">
-          <motion.div
-            style={shouldReduceMotion ? undefined : { x: bottomRowX }}
-            className="flex gap-4 sm:gap-5 px-4 sm:px-8 w-max"
-          >
-            {BOTTOM_CORRIDOR_CARDS.map((card, i) => (
-              <CorridorCard key={card.num} item={card} accent={i % 2 === 0} />
-            ))}
-            {BOTTOM_CORRIDOR_CARDS.slice(0, 2).map((card, i) => (
-              <CorridorCard
-                key={`dup-bot-${card.num}`}
-                item={card}
-                accent={i % 2 === 0}
+              <div className="h-1.5 w-full rounded-full bg-[#B0D8EB]/60 overflow-hidden">
+                <motion.div
+                  style={
+                    shouldReduceMotion
+                      ? { width: '100%' }
+                      : { width: progressWidth }
+                  }
+                  className="h-full rounded-full bg-[#FF641C]"
+                />
+              </div>
+
+              <div className="grid grid-cols-4 gap-2 pt-1">
+                {STAGES.map((stage, idx) => {
+                  const isCurrent = idx === activeStage;
+                  const isPassed = idx <= activeStage;
+                  return (
+                    <div
+                      key={stage.num}
+                      className={`rounded-lg px-2 py-1.5 text-center transition-colors ${
+                        isCurrent
+                          ? 'bg-[#172B3A] text-white'
+                          : isPassed
+                          ? 'bg-white text-[#172B3A] border border-[#FF641C]/35'
+                          : 'bg-white/60 text-[#687783] border border-[#172B3A]/8'
+                      }`}
+                    >
+                      <span className="block text-[11px] font-bold tabular-nums">
+                        {stage.num}
+                      </span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div>
+              <Link
+                to="/services"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#172B3A] hover:text-[#FF641C] transition-colors"
+              >
+                <span>View Detailed Service Specifications</span>
+                <ArrowUpRight className="h-4 w-4 text-[#FF641C]" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+
+          {/* Right Scroll-Stacking Depth Cards */}
+          <div className="lg:col-span-7 space-y-6 lg:space-y-8">
+            {STAGES.map((item, idx) => (
+              <StackingStageCard
+                key={item.num}
+                item={item}
+                index={idx}
+                total={STAGES.length}
+                scrollYProgress={smoothProgress}
+                shouldReduceMotion={shouldReduceMotion}
               />
             ))}
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>

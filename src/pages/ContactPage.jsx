@@ -44,8 +44,20 @@ export default function ContactPage() {
 
   useEffect(() => {
     const paramService = searchParams.get('service');
-    if (paramService) {
-      setFormData((prev) => ({ ...prev, serviceRequired: paramService }));
+    const paramPickup = searchParams.get('pickup');
+    const paramDelivery = searchParams.get('delivery');
+    const paramLoad = searchParams.get('load');
+
+    if (paramService || paramPickup || paramDelivery || paramLoad) {
+      setFormData((prev) => ({
+        ...prev,
+        ...(paramService ? { serviceRequired: paramService } : {}),
+        ...(paramPickup ? { pickupLocation: paramPickup } : {}),
+        ...(paramDelivery ? { deliveryLocation: paramDelivery } : {}),
+        ...(paramLoad && !prev.message
+          ? { message: `Preferred load format: ${paramLoad}.` }
+          : {}),
+      }));
     }
   }, [searchParams]);
 
