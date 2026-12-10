@@ -48,27 +48,29 @@ export default function HomePage() {
         description="Smart, reliable and seamless logistics solutions connecting businesses to opportunities. STEDEX delivers efficiency, transparency and trust across Bangalore and India."
       />
 
-      {/* ==================== SECTION 1: HALF-BLEED ARCHITECTURAL HERO ==================== */}
+      {/* ==================== SECTION 1: FULL-BLEED CINEMATIC HERO ==================== */}
       <section
         ref={heroRef}
-        className="relative min-h-[86vh] flex items-center overflow-hidden bg-white pt-28 pb-14 sm:pt-32 sm:pb-16 lg:py-0 border-b border-[#172B3A]/8"
+        className="relative min-h-[92vh] flex items-center overflow-hidden bg-[#172B3A] pt-28 pb-20 sm:pt-36 sm:pb-24"
       >
-        {/* Desktop Right-Half Full-Bleed Highway Freight Visual */}
-        <div className="hidden lg:block absolute inset-y-0 right-0 w-[56%] overflow-hidden">
+        {/* Full-Bleed Highway Freight Background */}
+        <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <motion.img
             style={shouldReduceMotion ? undefined : { scale: heroImgScale }}
             src={IMAGES.heroHighway}
             alt="STEDEX freight truck moving cargo along a modern expressway"
-            className="h-full w-full object-cover object-[58%_center]"
+            className="h-full w-full object-cover object-[64%_center]"
           />
-          {/* Silky left-seam white gradient blend */}
-          <div className="pointer-events-none absolute inset-y-0 left-0 w-44 bg-gradient-to-r from-white via-white/75 to-transparent" />
-          {/* Top navbar clarity fade */}
-          <div className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/80 to-transparent" />
+          {/* Left-to-Right Editorial Scrim for Crisp Headline Readability */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#172B3A]/90 via-[#172B3A]/58 via-50% to-[#172B3A]/18" />
+          {/* Top Navbar Contrast Scrim */}
+          <div className="absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-[#172B3A]/75 via-[#172B3A]/25 to-transparent" />
+          {/* Subtle Bottom Anchoring Vignette */}
+          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#172B3A]/55 to-transparent" />
         </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full lg:py-32">
-          <div className="lg:w-[48%] space-y-6">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">
+          <div className="max-w-xl space-y-6">
             <motion.div
               initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
@@ -76,7 +78,7 @@ export default function HomePage() {
               className="flex items-center gap-3"
             >
               <span className="h-[2px] w-7 bg-[#FF641C]" />
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#172B3A]">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-white/90">
                 <MapPin className="h-3.5 w-3.5 text-[#FF641C]" aria-hidden="true" />
                 {BRAND.location}
               </span>
@@ -86,7 +88,7 @@ export default function HomePage() {
               initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.06 }}
-              className="text-4xl font-bold tracking-tight text-[#172B3A] sm:text-5xl lg:text-[56px] lg:leading-[1.06]"
+              className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[60px] lg:leading-[1.06]"
             >
               Moving Logistics{' '}
               <span className="text-[#FF641C]">Forward.</span>
@@ -96,7 +98,7 @@ export default function HomePage() {
               initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.12 }}
-              className="max-w-lg text-base leading-relaxed text-[#687783] sm:text-lg"
+              className="max-w-lg text-base leading-relaxed text-white/85 sm:text-lg"
             >
               Smart, reliable and seamless logistics solutions connecting
               businesses to opportunities. STEDEX delivers efficiency,
@@ -108,11 +110,11 @@ export default function HomePage() {
               initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.18 }}
-              className="flex flex-wrap items-center gap-3.5 pt-1"
+              className="flex flex-wrap items-center gap-3.5 pt-2"
             >
               <Link
                 to="/services"
-                className="inline-flex items-center gap-2.5 rounded-full bg-[#FF641C] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_12px_28px_-8px_rgba(255,100,28,0.55)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#e85512]"
+                className="inline-flex items-center gap-2.5 rounded-full bg-[#FF641C] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_14px_32px_-8px_rgba(255,100,28,0.65)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#e85512]"
               >
                 <span>Explore Our Services</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -120,20 +122,11 @@ export default function HomePage() {
 
               <Link
                 to="/contact#quote"
-                className="inline-flex items-center gap-2 rounded-full border border-[#172B3A]/15 bg-white px-7 py-3.5 text-sm font-semibold text-[#172B3A] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#FF641C] hover:text-[#FF641C]"
+                className="inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/12 backdrop-blur-md px-7 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-white hover:text-[#172B3A]"
               >
                 <span>Get a Quote</span>
               </Link>
             </motion.div>
-          </div>
-
-          {/* Mobile & Tablet Clean Highway Visual */}
-          <div className="mt-10 lg:hidden overflow-hidden rounded-2xl border border-[#172B3A]/10 shadow-sm">
-            <img
-              src={IMAGES.heroHighway}
-              alt="STEDEX freight truck moving cargo along a modern expressway"
-              className="w-full aspect-[16/10] object-cover object-center"
-            />
           </div>
         </div>
       </section>
