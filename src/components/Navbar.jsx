@@ -30,16 +30,10 @@ export default function Navbar() {
     } else {
       document.body.style.overflow = '';
     }
-    const isHomeHero = location.pathname === '/';
-  const useLightNav = isHomeHero && !scrolled;
-
-  return () => {
+    return () => {
       document.body.style.overflow = '';
     };
   }, [mobileOpen]);
-
-  const isHomeHero = location.pathname === '/';
-  const useLightNav = isHomeHero && !scrolled;
 
   return (
     <header
@@ -56,7 +50,7 @@ export default function Navbar() {
           aria-label="STEDEX Home"
           className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF641C] rounded-xl"
         >
-          <Logo variant={useLightNav ? 'light' : 'dark'} />
+          <Logo variant="dark" />
         </Link>
 
         {/* Desktop Navigation */}
@@ -67,20 +61,13 @@ export default function Navbar() {
                 ? location.pathname === '/'
                 : location.pathname.startsWith(item.path);
 
-            const isHomeHero = location.pathname === '/';
-  const useLightNav = isHomeHero && !scrolled;
-
-  return (
+            return (
               <Link
                 key={item.path}
                 to={item.path}
                 className={`relative px-3.5 py-2 text-sm font-medium transition-colors duration-200 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF641C] ${
                   isActive
-                    ? useLightNav
-                      ? 'text-white font-semibold'
-                      : 'text-[#FF641C] font-semibold'
-                    : useLightNav
-                    ? 'text-white/85 hover:text-white'
+                    ? 'text-[#FF641C] font-semibold'
                     : 'text-[#172B3A]/85 hover:text-[#172B3A]'
                 }`}
               >
@@ -112,11 +99,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileOpen}
-            className={`inline-flex md:hidden h-10 w-10 items-center justify-center rounded-xl border backdrop-blur-md shadow-sm transition-colors hover:border-[#FF641C]/60 ${
-              useLightNav
-                ? 'border-white/25 bg-white/12 text-white'
-                : 'border-[#B0D8EB]/60 bg-white/80 text-[#172B3A] hover:text-[#FF641C]'
-            }`}
+            className="inline-flex md:hidden h-10 w-10 items-center justify-center rounded-xl border border-[#B0D8EB]/60 bg-white/80 backdrop-blur-md text-[#172B3A] shadow-sm transition-colors hover:border-[#FF641C]/50 hover:text-[#FF641C]"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -140,10 +123,7 @@ export default function Navbar() {
                     ? location.pathname === '/'
                     : location.pathname.startsWith(item.path);
 
-                const isHomeHero = location.pathname === '/';
-  const useLightNav = isHomeHero && !scrolled;
-
-  return (
+                return (
                   <Link
                     key={item.path}
                     to={item.path}

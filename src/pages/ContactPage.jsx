@@ -145,7 +145,6 @@ export default function ContactPage() {
       />
 
       <PageHero
-        badge="Contact & Quotes"
         breadcrumb="Contact"
         title="Let's Plan Your Next"
         highlight="Cargo Movement."
@@ -155,10 +154,10 @@ export default function ContactPage() {
       <section id="quote" className="bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
-            {/* Left Column: Contact Info + Business Hours + Location Card */}
+            {/* Left Column: Frosted Glass Contact Panels */}
             <div className="lg:col-span-5 space-y-6">
               <Reveal>
-                <div className="rounded-2xl p-7 sm:p-8 space-y-6 border border-[#172B3A]/10 bg-[#F2F8FC]/65">
+                <div className="glass-card-strong rounded-3xl bg-gradient-to-br from-white to-[#F2F8FC] p-7 sm:p-8 space-y-5">
                   <div>
                     <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#FF641C]">
                       Contact Information
@@ -169,8 +168,8 @@ export default function ContactPage() {
                   </div>
 
                   <div className="space-y-3.5">
-                    <div className="flex items-start gap-3.5 rounded-xl bg-white p-4 border border-[#172B3A]/8">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#FF641C]/12 text-[#FF641C]">
+                    <div className="flex items-start gap-3.5 rounded-2xl bg-white/90 p-4 border border-[#B0D8EB]/50">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FF641C]/12 text-[#FF641C]">
                         <MapPin className="h-5 w-5" aria-hidden="true" />
                       </div>
                       <div>
@@ -186,8 +185,8 @@ export default function ContactPage() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-3.5 rounded-xl bg-white p-4 border border-[#172B3A]/8">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#FF641C]/12 text-[#FF641C]">
+                    <div className="flex items-start gap-3.5 rounded-2xl bg-white/90 p-4 border border-[#B0D8EB]/50">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FF641C]/12 text-[#FF641C]">
                         <Phone className="h-5 w-5" aria-hidden="true" />
                       </div>
                       <div>
@@ -200,8 +199,8 @@ export default function ContactPage() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-3.5 rounded-xl bg-white p-4 border border-[#172B3A]/8">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#FF641C]/12 text-[#FF641C]">
+                    <div className="flex items-start gap-3.5 rounded-2xl bg-white/90 p-4 border border-[#B0D8EB]/50">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FF641C]/12 text-[#FF641C]">
                         <Mail className="h-5 w-5" aria-hidden="true" />
                       </div>
                       <div>
@@ -219,14 +218,14 @@ export default function ContactPage() {
 
               {/* Business Hours */}
               <Reveal delay={0.08}>
-                <div className="rounded-2xl border border-[#172B3A]/10 bg-white p-7 space-y-4">
+                <div className="glass-card rounded-3xl p-7 space-y-4">
                   <div className="flex items-center gap-2.5">
                     <Clock className="h-5 w-5 text-[#FF641C]" aria-hidden="true" />
                     <h3 className="text-lg font-bold text-[#172B3A]">
                       Business Hours
                     </h3>
                   </div>
-                  <div className="divide-y divide-[#172B3A]/8 text-sm">
+                  <div className="divide-y divide-[#B0D8EB]/40 text-sm">
                     {CONTACT_INFO.businessHours.map((row) => (
                       <div
                         key={row.day}
@@ -242,7 +241,7 @@ export default function ContactPage() {
 
               {/* Location Visual */}
               <Reveal delay={0.12}>
-                <div className="relative overflow-hidden rounded-2xl border border-[#172B3A]/10 bg-[#F2F8FC]/60 p-6">
+                <div className="glass-card rounded-3xl bg-[#F2F8FC]/70 p-6">
                   <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center gap-2">
                       <Navigation className="h-4.5 w-4.5 text-[#FF641C]" aria-hidden="true" />
@@ -255,7 +254,7 @@ export default function ContactPage() {
                     </span>
                   </div>
 
-                  <div className="relative h-44 rounded-xl bg-white border border-[#172B3A]/10 overflow-hidden flex items-center justify-center">
+                  <div className="relative h-44 rounded-2xl bg-white border border-[#B0D8EB]/60 overflow-hidden flex items-center justify-center">
                     <svg
                       viewBox="0 0 360 170"
                       className="absolute inset-0 h-full w-full"
@@ -275,7 +274,6 @@ export default function ContactPage() {
                         stroke="#FF641C"
                         strokeWidth="2"
                         strokeDasharray="6 8"
-                        className="animate-route-dash"
                       />
                     </svg>
                     <div className="relative z-10 flex flex-col items-center text-center px-4">
@@ -297,15 +295,9 @@ export default function ContactPage() {
             {/* Right Column: Enquiry / Quote Form */}
             <div className="lg:col-span-7">
               <Reveal delay={0.06}>
-                <div className="rounded-2xl border border-[#172B3A]/10 bg-white p-7 sm:p-10 shadow-[0_16px_44px_-22px_rgba(23,43,58,0.14)]">
-                  <div className="mb-8 border-b border-[#172B3A]/8 pb-6">
-                    <div className="flex items-center gap-3">
-                      <span className="h-[2px] w-7 bg-[#FF641C]" />
-                      <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FF641C]">
-                        Request a Quote
-                      </span>
-                    </div>
-                    <h2 className="mt-2.5 text-2xl font-bold text-[#172B3A] sm:text-3xl">
+                <div className="glass-card-strong rounded-3xl p-7 sm:p-10">
+                  <div className="mb-8 border-b border-[#B0D8EB]/40 pb-6">
+                    <h2 className="text-2xl font-bold text-[#172B3A] sm:text-3xl">
                       Logistics Quotation &amp; Enquiry
                     </h2>
                     <p className="mt-1.5 text-sm text-[#687783]">
@@ -316,7 +308,7 @@ export default function ContactPage() {
                   {status.type === 'success' && (
                     <div
                       role="status"
-                      className="mb-6 flex items-start gap-3 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900"
+                      className="mb-6 flex items-start gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900"
                     >
                       <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" />
                       <div>
@@ -333,7 +325,7 @@ export default function ContactPage() {
                   {status.type === 'error' && (
                     <div
                       role="alert"
-                      className="mb-6 flex items-start gap-3 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-900"
+                      className="mb-6 flex items-start gap-3 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm text-red-900"
                     >
                       <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-red-600" />
                       <p className="font-medium">{status.message}</p>
@@ -359,7 +351,7 @@ export default function ContactPage() {
                           className={`w-full rounded-xl border px-4 py-3 text-sm text-[#172B3A] placeholder:text-[#687783]/60 focus:outline-none focus:ring-2 transition-all ${
                             errors.fullName
                               ? 'border-red-400 focus:ring-red-200'
-                              : 'border-[#172B3A]/15 bg-[#F5F7F9]/60 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
+                              : 'border-[#B0D8EB] bg-[#F2F8FC]/40 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
                           }`}
                         />
                         {errors.fullName && (
@@ -381,7 +373,7 @@ export default function ContactPage() {
                           value={formData.companyName}
                           onChange={handleChange}
                           placeholder="Business / organization name"
-                          className="w-full rounded-xl border border-[#172B3A]/15 bg-[#F5F7F9]/60 px-4 py-3 text-sm text-[#172B3A] placeholder:text-[#687783]/60 focus:border-[#FF641C] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#FF641C]/20 transition-all"
+                          className="w-full rounded-xl border border-[#B0D8EB] bg-[#F2F8FC]/40 px-4 py-3 text-sm text-[#172B3A] placeholder:text-[#687783]/60 focus:border-[#FF641C] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#FF641C]/20 transition-all"
                         />
                       </div>
 
@@ -402,7 +394,7 @@ export default function ContactPage() {
                           className={`w-full rounded-xl border px-4 py-3 text-sm text-[#172B3A] placeholder:text-[#687783]/60 focus:outline-none focus:ring-2 transition-all ${
                             errors.email
                               ? 'border-red-400 focus:ring-red-200'
-                              : 'border-[#172B3A]/15 bg-[#F5F7F9]/60 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
+                              : 'border-[#B0D8EB] bg-[#F2F8FC]/40 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
                           }`}
                         />
                         {errors.email && (
@@ -427,7 +419,7 @@ export default function ContactPage() {
                           className={`w-full rounded-xl border px-4 py-3 text-sm text-[#172B3A] placeholder:text-[#687783]/60 focus:outline-none focus:ring-2 transition-all ${
                             errors.phone
                               ? 'border-red-400 focus:ring-red-200'
-                              : 'border-[#172B3A]/15 bg-[#F5F7F9]/60 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
+                              : 'border-[#B0D8EB] bg-[#F2F8FC]/40 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
                           }`}
                         />
                         {errors.phone && (
@@ -448,7 +440,7 @@ export default function ContactPage() {
                         name="serviceRequired"
                         value={formData.serviceRequired}
                         onChange={handleChange}
-                        className="w-full rounded-xl border border-[#172B3A]/15 bg-[#F5F7F9]/60 px-4 py-3 text-sm text-[#172B3A] focus:border-[#FF641C] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#FF641C]/20 transition-all"
+                        className="w-full rounded-xl border border-[#B0D8EB] bg-[#F2F8FC]/40 px-4 py-3 text-sm text-[#172B3A] focus:border-[#FF641C] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#FF641C]/20 transition-all"
                       >
                         {SERVICE_OPTIONS.map((opt) => (
                           <option key={opt} value={opt}>
@@ -475,11 +467,11 @@ export default function ContactPage() {
                           type="text"
                           value={formData.pickupLocation}
                           onChange={handleChange}
-                          placeholder="e.g. Peenya Industrial Area, Bangalore"
+                          placeholder="e.g. Origin Warehouse / Industrial Hub, Bangalore"
                           className={`w-full rounded-xl border px-4 py-3 text-sm text-[#172B3A] placeholder:text-[#687783]/60 focus:outline-none focus:ring-2 transition-all ${
                             errors.pickupLocation
                               ? 'border-red-400 focus:ring-red-200'
-                              : 'border-[#172B3A]/15 bg-[#F5F7F9]/60 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
+                              : 'border-[#B0D8EB] bg-[#F2F8FC]/40 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
                           }`}
                         />
                         {errors.pickupLocation && (
@@ -500,11 +492,11 @@ export default function ContactPage() {
                           type="text"
                           value={formData.deliveryLocation}
                           onChange={handleChange}
-                          placeholder="e.g. Chennai / Hyderabad / Whitefield"
+                          placeholder="e.g. Destination Port / Commercial Hub / City"
                           className={`w-full rounded-xl border px-4 py-3 text-sm text-[#172B3A] placeholder:text-[#687783]/60 focus:outline-none focus:ring-2 transition-all ${
                             errors.deliveryLocation
                               ? 'border-red-400 focus:ring-red-200'
-                              : 'border-[#172B3A]/15 bg-[#F5F7F9]/60 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
+                              : 'border-[#B0D8EB] bg-[#F2F8FC]/40 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
                           }`}
                         />
                         {errors.deliveryLocation && (
@@ -530,7 +522,7 @@ export default function ContactPage() {
                         className={`w-full rounded-xl border px-4 py-3 text-sm text-[#172B3A] placeholder:text-[#687783]/60 focus:outline-none focus:ring-2 transition-all ${
                           errors.message
                             ? 'border-red-400 focus:ring-red-200'
-                            : 'border-[#172B3A]/15 bg-[#F5F7F9]/60 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
+                            : 'border-[#B0D8EB] bg-[#F2F8FC]/40 focus:border-[#FF641C] focus:bg-white focus:ring-[#FF641C]/20'
                         }`}
                       />
                       {errors.message && (

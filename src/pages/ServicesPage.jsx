@@ -32,22 +32,21 @@ export default function ServicesPage() {
       />
 
       <PageHero
-        badge="Our Services"
         breadcrumb="Services"
         title="Comprehensive Logistics Built for"
         highlight="Speed & Reliability."
         description="From full-truckload road corridors and smart warehousing to precision last-mile delivery—discover tailored cargo solutions engineered out of Bangalore."
       />
 
-      {/* Quick Service Jump Bar */}
-      <section className="bg-white/95 border-b border-[#172B3A]/8 py-4 sticky top-[64px] z-30 backdrop-blur-md">
+      {/* Sticky Quick Jump Bar */}
+      <section className="bg-white/95 border-b border-[#B0D8EB]/35 py-3.5 sticky top-[64px] z-30 backdrop-blur-lg">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2 overflow-x-auto pb-1">
             {SERVICES_DATA.map((service) => (
               <a
                 key={service.id}
                 href={`#${service.slug}`}
-                className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-[#172B3A]/10 bg-[#F2F8FC]/60 px-3.5 py-1.5 text-xs font-semibold text-[#172B3A] transition-colors hover:border-[#FF641C] hover:bg-white hover:text-[#FF641C]"
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-[#B0D8EB]/50 bg-[#F2F8FC]/65 px-3.5 py-2 text-xs font-semibold text-[#172B3A] transition-colors hover:border-[#FF641C] hover:bg-white hover:text-[#FF641C]"
               >
                 <ServiceIcon name={service.iconName} className="h-3.5 w-3.5 text-[#FF641C]" />
                 <span>{service.title}</span>
@@ -57,8 +56,8 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Alternating Image-and-Content Service Sections */}
-      <div className="divide-y divide-[#172B3A]/8">
+      {/* Alternating Service Showcases */}
+      <div className="divide-y divide-[#B0D8EB]/30">
         {SERVICES_DATA.map((service, idx) => {
           const isReversed = idx % 2 === 1;
           const displayTitle =
@@ -73,86 +72,64 @@ export default function ServicesPage() {
               key={service.id}
               id={service.slug}
               className={`py-20 sm:py-24 ${
-                isReversed ? 'bg-[#F2F8FC]/65' : 'bg-white'
+                isReversed ? 'bg-[#F2F8FC]/45' : 'bg-white'
               }`}
             >
               <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
-                  {/* Image Column */}
                   <div
                     className={`lg:col-span-6 ${
                       isReversed ? 'lg:order-2' : 'lg:order-1'
                     }`}
                   >
-                    <Reveal>
-                      <div className="relative overflow-hidden rounded-2xl border border-[#172B3A]/10 bg-white p-2 shadow-[0_20px_50px_-24px_rgba(23,43,58,0.18)]">
-                        <ServiceVisual
-                          imageKey={service.imageKey}
-                          alt={`${displayTitle} by STEDEX`}
-                          className="aspect-[16/11] w-full rounded-xl object-cover"
-                        />
-                      </div>
-                    </Reveal>
+                    <div className="overflow-hidden rounded-3xl border border-[#B0D8EB]/45 shadow-[0_20px_50px_-28px_rgba(23,43,58,0.14)]">
+                      <ServiceVisual
+                        imageKey={service.imageKey}
+                        alt={`${displayTitle} by STEDEX`}
+                        className="aspect-[16/11] w-full object-cover"
+                      />
+                    </div>
                   </div>
 
-                  {/* Content Column */}
                   <div
-                    className={`lg:col-span-6 space-y-6 ${
+                    className={`lg:col-span-6 space-y-5 ${
                       isReversed ? 'lg:order-1' : 'lg:order-2'
                     }`}
                   >
-                    <Reveal delay={0.06}>
-                      <div className="flex items-center gap-3">
-                        <span className="h-[2px] w-7 bg-[#FF641C]" />
-                        <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FF641C]">
-                          0{idx + 1} · Core Capability
-                        </span>
-                      </div>
-
-                      <h2 className="mt-3 text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
+                    <Reveal>
+                      <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
                         {displayTitle}
                       </h2>
                     </Reveal>
 
-                    <Reveal delay={0.12}>
-                      <p className="text-base leading-relaxed text-[#687783]">
-                        {service.fullDesc}
-                      </p>
-                    </Reveal>
+                    <p className="text-base leading-relaxed text-[#687783]">
+                      {service.fullDesc}
+                    </p>
 
-                    <Reveal delay={0.16}>
-                      <div className="rounded-xl bg-white p-6 border border-[#172B3A]/10 space-y-3">
-                        <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-[#172B3A]">
-                          Key Benefits
-                        </h3>
-                        <ul className="space-y-2.5">
-                          {service.benefits.map((benefit) => (
-                            <li
-                              key={benefit}
-                              className="flex items-start gap-2.5 text-sm text-[#172B3A]/90"
-                            >
-                              <CheckCircle2
-                                className="mt-0.5 h-4 w-4 shrink-0 text-[#FF641C]"
-                                aria-hidden="true"
-                              />
-                              <span>{benefit}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    </Reveal>
-
-                    <Reveal delay={0.2}>
-                      <div className="pt-1">
-                        <Link
-                          to={`/contact?service=${encodeURIComponent(displayTitle)}#quote`}
-                          className="inline-flex items-center gap-2.5 rounded-full bg-[#FF641C] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_24px_-8px_rgba(255,100,28,0.5)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#e85512]"
+                    <ul className="space-y-2.5 rounded-2xl border border-[#B0D8EB]/45 bg-white p-6">
+                      {service.benefits.map((benefit) => (
+                        <li
+                          key={benefit}
+                          className="flex items-start gap-2.5 text-sm text-[#172B3A]/90"
                         >
-                          <span>Enquire About {service.title}</span>
-                          <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                        </Link>
-                      </div>
-                    </Reveal>
+                          <CheckCircle2
+                            className="mt-0.5 h-4 w-4 shrink-0 text-[#FF641C]"
+                            aria-hidden="true"
+                          />
+                          <span>{benefit}</span>
+                        </li>
+                      ))}
+                    </ul>
+
+                    <div className="pt-1">
+                      <Link
+                        to={`/contact?service=${encodeURIComponent(displayTitle)}#quote`}
+                        className="inline-flex items-center gap-2 rounded-full bg-[#FF641C] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_12px_28px_-8px_rgba(255,100,28,0.5)] transition-colors duration-200 hover:bg-[#e85512]"
+                      >
+                        <span>Enquire About {service.title}</span>
+                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                      </Link>
+                    </div>
                   </div>
                 </div>
               </div>

@@ -4,8 +4,8 @@ import { motion, useReducedMotion } from 'framer-motion';
 export default function Reveal({
   children,
   delay = 0,
-  y = 24,
-  duration = 0.55,
+  y = 8,
+  duration = 0.3,
   className = '',
   once = true,
 }) {
@@ -23,7 +23,7 @@ export default function Reveal({
       transition={{
         duration,
         delay,
-        ease: [0.22, 1, 0.36, 1],
+        ease: 'easeOut',
       }}
       className={className}
     >

@@ -78,7 +78,6 @@ export default function AboutPage() {
       />
 
       <PageHero
-        badge="About STEDEX"
         breadcrumb="About"
         title="Moving Businesses Forward With"
         highlight="Purpose & Precision."
@@ -91,95 +90,81 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-6 space-y-5">
               <Reveal>
-                <div className="flex items-center gap-3">
-                  <span className="h-[2px] w-7 bg-[#FF641C]" />
-                  <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FF641C]">
-                    Who We Are
-                  </span>
-                </div>
-                <h2 className="mt-3 text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
+                <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
                   Built in Bangalore for Modern Supply Chains
                 </h2>
               </Reveal>
-              <Reveal delay={0.08}>
-                <p className="text-base leading-relaxed text-[#687783]">
-                  Operating out of{' '}
-                  <strong className="font-semibold text-[#172B3A]">
-                    {BRAND.location}
-                  </strong>
-                  , {BRAND.legalName} bridges the gap between traditional freight movement and modern, transparent logistics execution. Behind every shipment is a business promise waiting to be fulfilled.
-                </p>
-              </Reveal>
-              <Reveal delay={0.12}>
-                <p className="text-base leading-relaxed text-[#687783]">
-                  From scheduled commercial road freight to organized warehousing and urban last-mile distribution, we keep operations straightforward, accountable, and built around your delivery schedules.
-                </p>
-              </Reveal>
+              <p className="text-base leading-relaxed text-[#687783]">
+                Operating out of{' '}
+                <strong className="font-semibold text-[#172B3A]">
+                  {BRAND.location}
+                </strong>
+                , {BRAND.legalName} bridges the gap between traditional freight movement and modern, transparent logistics execution. Behind every shipment is a business promise waiting to be fulfilled.
+              </p>
+              <p className="text-base leading-relaxed text-[#687783]">
+                From scheduled commercial road freight to organized warehousing and urban last-mile distribution, we keep operations straightforward, accountable, and built around your delivery schedules.
+              </p>
 
-              <Reveal delay={0.16}>
-                <div className="grid grid-cols-2 border-t border-l border-[#172B3A]/10 pt-0">
-                  {PLACEHOLDER_STATS.map((stat) => (
-                    <div
-                      key={stat.id}
-                      className="border-r border-b border-[#172B3A]/10 bg-[#F2F8FC]/40 p-4"
-                    >
-                      <p className="text-base font-bold text-[#FF641C]">
-                        {stat.value}
-                      </p>
-                      <p className="text-xs font-semibold text-[#172B3A]">
-                        {stat.label}
-                      </p>
-                      <p className="text-[11px] text-[#687783] mt-0.5">
-                        {stat.note}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </Reveal>
+              <div className="grid grid-cols-2 gap-4 pt-2">
+                {PLACEHOLDER_STATS.map((stat, idx) => (
+                  <div
+                    key={stat.id}
+                    className="rounded-2xl border border-[#B0D8EB]/45 bg-[#F2F8FC]/55 p-4 sm:p-5"
+                  >
+                    <p className={`text-base font-bold ${idx === 0 ? 'text-[#FF641C]' : 'text-[#172B3A]'}`}>
+                      {stat.value}
+                    </p>
+                    <p className="text-xs font-semibold text-[#172B3A]">
+                      {stat.label}
+                    </p>
+                    <p className="text-[11px] text-[#687783] mt-0.5">
+                      {stat.note}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
 
             <div className="lg:col-span-6">
-              <Reveal delay={0.1}>
-                <div className="overflow-hidden rounded-2xl border border-[#172B3A]/10 bg-[#F2F8FC] p-2 shadow-[0_20px_50px_-24px_rgba(23,43,58,0.18)]">
-                  <ServiceVisual
-                    imageKey="freightFleet"
-                    alt="STEDEX logistics terminal and modern fleet operations"
-                    className="aspect-[4/3] w-full rounded-xl object-cover"
-                  />
-                </div>
-              </Reveal>
+              <div className="overflow-hidden rounded-3xl border border-[#B0D8EB]/45 shadow-[0_20px_50px_-28px_rgba(23,43,58,0.14)]">
+                <ServiceVisual
+                  imageKey="freightFleet"
+                  alt="STEDEX logistics terminal and modern fleet operations"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Our Mission & Vision */}
-      <section className="bg-[#F2F8FC] py-20 border-y border-[#172B3A]/8">
+      <section className="bg-[#F2F8FC]/65 py-20 border-y border-[#B0D8EB]/35">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             <Reveal>
-              <div className="h-full rounded-2xl bg-white p-8 sm:p-10 border border-[#172B3A]/10">
-                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#FF641C]/12 text-[#FF641C]">
+              <div className="h-full rounded-3xl border border-[#B0D8EB]/50 bg-white p-8 sm:p-10">
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F2F8FC] text-[#FF641C]">
                   <Target className="h-6 w-6" aria-hidden="true" />
                 </div>
-                <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#FF641C]">
+                <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#FF641C]">
                   Our Mission
                 </span>
                 <h3 className="mt-2 text-2xl font-bold text-[#172B3A]">
                   Delivering Certainty at Every Kilometre
                 </h3>
                 <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#687783]">
-                  To empower businesses in Bangalore and across India with seamless, punctual, and transparent logistics solutions—ensuring every shipment is handled with care, precision, and accountability from pickup to final delivery.
+                  To empower global and regional enterprises from our Bangalore headquarters with seamless, punctual, and transparent logistics solutions—ensuring every shipment is handled with care, precision, and accountability from pickup to final delivery.
                 </p>
               </div>
             </Reveal>
 
-            <Reveal delay={0.08}>
-              <div className="h-full rounded-2xl bg-gradient-to-br from-white to-[#B0D8EB]/22 p-8 sm:p-10 border border-[#B0D8EB]/70">
-                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#172B3A] text-[#B0D8EB]">
+            <Reveal delay={0.06}>
+              <div className="h-full rounded-3xl border border-[#B0D8EB]/50 bg-white p-8 sm:p-10">
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#172B3A] text-[#B0D8EB]">
                   <Eye className="h-6 w-6" aria-hidden="true" />
                 </div>
-                <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#172B3A]">
+                <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#172B3A]">
                   Our Vision
                 </span>
                 <h3 className="mt-2 text-2xl font-bold text-[#172B3A]">
@@ -198,26 +183,18 @@ export default function AboutPage() {
       <section className="bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="max-w-2xl space-y-2.5 mb-12">
-              <div className="flex items-center gap-3">
-                <span className="h-[2px] w-7 bg-[#FF641C]" />
-                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FF641C]">
-                  Our Core Values
-                </span>
-              </div>
-              <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
-                Principles That Guide Every Dispatch
-              </h2>
-            </div>
+            <h2 className="mb-12 text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
+              Principles That Guide Every Dispatch
+            </h2>
           </Reveal>
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {CORE_VALUES.map((val, idx) => {
               const Icon = val.icon;
               return (
-                <Reveal key={val.title} delay={idx * 0.05}>
-                  <div className="h-full rounded-xl border border-[#172B3A]/10 bg-[#F2F8FC]/45 p-6 transition-colors duration-200 hover:bg-white hover:border-[#B0D8EB]">
-                    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-white text-[#FF641C] border border-[#B0D8EB]/60">
+                <Reveal key={val.title} delay={idx * 0.04}>
+                  <div className="h-full rounded-2xl border border-[#B0D8EB]/50 bg-white p-6">
+                    <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#F2F8FC] text-[#FF641C]">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </div>
                     <h3 className="text-lg font-bold text-[#172B3A] mb-2">
@@ -235,27 +212,19 @@ export default function AboutPage() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="bg-[#F2F8FC] py-20 border-y border-[#172B3A]/8">
+      <section className="bg-[#F2F8FC]/65 py-20 border-y border-[#B0D8EB]/35">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="mb-12 max-w-2xl space-y-2.5">
-              <div className="flex items-center gap-3">
-                <span className="h-[2px] w-7 bg-[#FF641C]" />
-                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FF641C]">
-                  Why Choose Us
-                </span>
-              </div>
-              <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
-                Dependable Operations From End to End
-              </h2>
-            </div>
+            <h2 className="mb-12 text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
+              Dependable Operations From End to End
+            </h2>
           </Reveal>
 
           <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
             {WHY_CHOOSE_DATA.map((item, idx) => (
               <Reveal key={item.title} delay={idx * 0.04}>
-                <div className="flex items-start gap-4 rounded-xl bg-white p-6 border border-[#172B3A]/10 h-full">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#F2F8FC] text-[#FF641C]">
+                <div className="flex items-start gap-4 rounded-2xl border border-[#B0D8EB]/50 bg-white p-6 h-full">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F2F8FC] text-[#FF641C]">
                     <ServiceIcon name={item.iconName} className="h-5 w-5" />
                   </div>
                   <div>
@@ -278,26 +247,18 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <Reveal>
-                <div className="overflow-hidden rounded-2xl border border-[#172B3A]/10 bg-[#F2F8FC] p-2 shadow-[0_20px_50px_-24px_rgba(23,43,58,0.18)]">
-                  <ServiceVisual
-                    imageKey="lastMile"
-                    alt="STEDEX urban delivery capabilities in Bangalore"
-                    className="aspect-[4/3] w-full rounded-xl object-cover"
-                  />
-                </div>
-              </Reveal>
+              <div className="overflow-hidden rounded-3xl border border-[#B0D8EB]/45 shadow-[0_20px_50px_-28px_rgba(23,43,58,0.14)]">
+                <ServiceVisual
+                  imageKey="lastMile"
+                  alt="STEDEX urban delivery capabilities in Bangalore"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </div>
             </div>
 
             <div className="lg:col-span-7 space-y-6">
               <Reveal>
-                <div className="flex items-center gap-3">
-                  <span className="h-[2px] w-7 bg-[#FF641C]" />
-                  <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FF641C]">
-                    Logistics Capabilities
-                  </span>
-                </div>
-                <h2 className="mt-3 text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
+                <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] sm:text-4xl">
                   Structured Infrastructure for Smooth Movement
                 </h2>
               </Reveal>
@@ -306,8 +267,8 @@ export default function AboutPage() {
                 {CAPABILITIES.map((cap, idx) => {
                   const Icon = cap.icon;
                   return (
-                    <Reveal key={cap.title} delay={idx * 0.05}>
-                      <div className="rounded-xl border border-[#172B3A]/10 bg-white p-5 h-full">
+                    <Reveal key={cap.title} delay={idx * 0.04}>
+                      <div className="rounded-2xl border border-[#B0D8EB]/50 bg-[#F2F8FC]/40 p-5 h-full">
                         <div className="mb-2.5 flex items-center gap-2.5">
                           <Icon className="h-5 w-5 text-[#FF641C]" aria-hidden="true" />
                           <h3 className="text-sm font-bold text-[#172B3A]">

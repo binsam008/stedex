@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T11:50:00+05:30",
+  "title": "Design System: STEDEX Logistics LLP",
+  "extensions": {
+    "colorMeta": {
+      "pure-white": {
+        "role": "primary",
+        "displayName": "Pure White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#202529", "#3B434A", "#5A656E", "#7B8893", "#9EAAB4", "#C2CCD4", "#E2E8ED", "#FFFFFF"]
+      },
+      "powder-ice": {
+        "role": "primary",
+        "displayName": "Powder Ice",
+        "canonical": "#B0D8EB",
+        "tonalRamp": ["#132630", "#224354", "#35647B", "#4F87A3", "#70A9C5", "#93C4DC", "#B0D8EB", "#EAF5FA"]
+      },
+      "signal-racing-orange": {
+        "role": "secondary",
+        "displayName": "Signal Racing Orange",
+        "canonical": "#FF641C",
+        "tonalRamp": ["#3D1402", "#6B2404", "#9E3608", "#D1490D", "#FF641C", "#FF864D", "#FFAE87", "#FFE6DA"]
+      },
+      "signal-orange-hover": {
+        "role": "secondary",
+        "displayName": "Signal Orange Hover",
+        "canonical": "#E85512",
+        "tonalRamp": ["#361102", "#612004", "#913107", "#BD420B", "#E85512", "#F57A42", "#FAA67F", "#FDE4D8"]
+      },
+      "deep-harbor-navy": {
+        "role": "secondary",
+        "displayName": "Deep Harbor Navy",
+        "canonical": "#172B3A",
+        "tonalRamp": ["#0C1821", "#172B3A", "#254156", "#375A74", "#4F7592", "#7294AE", "#A4BDCE", "#E4ECF2"]
+      },
+      "brand-mark-navy": {
+        "role": "secondary",
+        "displayName": "Brand Mark Navy",
+        "canonical": "#0B285A",
+        "tonalRamp": ["#061633", "#0B285A", "#153D80", "#2655A3", "#4171C0", "#6B94D4", "#A4BEEC", "#E5EEFB"]
+      },
+      "frost-blue": {
+        "role": "neutral",
+        "displayName": "Frost Blue",
+        "canonical": "#F2F8FC",
+        "tonalRamp": ["#19242B", "#2C3E4A", "#435C6D", "#5E7C91", "#829EB2", "#A9C0D0", "#D1E2EE", "#F2F8FC"]
+      },
+      "slate-mist": {
+        "role": "neutral",
+        "displayName": "Slate Mist",
+        "canonical": "#F5F7F9",
+        "tonalRamp": ["#1D2226", "#333B42", "#4C5761", "#687581", "#8A96A1", "#B0B9C1", "#D4DBE0", "#F5F7F9"]
+      },
+      "muted-harbor": {
+        "role": "neutral",
+        "displayName": "Muted Harbor",
+        "canonical": "#687783",
+        "tonalRamp": ["#171C20", "#293239", "#3E4A54", "#54636F", "#687783", "#88959F", "#B3BCC3", "#E6EAED"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home Hero primary headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings and subpage PageHero titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card headings, process stages, and form headers."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions, benefit checklists, FAQ answers, and inputs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase eyebrows, form labels, and metadata badges."
+      }
+    },
+    "shadows": [
+      {
+        "name": "glass-subtle",
+        "value": "0 12px 32px -12px rgba(23, 43, 58, 0.08), 0 1px 0 0 rgba(255, 255, 255, 0.9) inset",
+        "purpose": "Standard frosted-glass cards and stat panels."
+      },
+      {
+        "name": "glass-strong",
+        "value": "0 24px 56px -18px rgba(23, 43, 58, 0.12), 0 4px 16px -4px rgba(176, 216, 235, 0.35), 0 1px 0 0 rgba(255, 255, 255, 0.95) inset",
+        "purpose": "Primary focal panels (Network Explorer, CTA inner card, Contact form)."
+      },
+      {
+        "name": "cta-orange",
+        "value": "0 12px 28px -8px rgba(255, 100, 28, 0.55)",
+        "purpose": "Primary Racing Orange pill CTA buttons."
+      },
+      {
+        "name": "nav-frosted",
+        "value": "0 8px 30px -14px rgba(23, 43, 58, 0.1)",
+        "purpose": "Scrolled sticky glass navigation bar."
+      }
+    ],
+    "motion": [
+      {
+        "name": "reveal-gentle",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Subtle 0.3s section reveal fade and accordion expansion."
+      },
+      {
+        "name": "nav-spring",
+        "value": "spring(stiffness: 380, damping: 30)",
+        "purpose": "Active navigation indicator transition."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary Signal Racing Orange pill CTA used for service discovery and quotation flows.",
+      "html": "<button class=\"ds-btn-primary\">Explore Our Services <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; background: #FF641C; color: #FFFFFF; font-family: Poppins, sans-serif; font-size: 14px; font-weight: 600; padding: 14px 28px; border: none; border-radius: 9999px; cursor: pointer; box-shadow: 0 12px 28px -8px rgba(255, 100, 28, 0.55); transition: background-color 0.2s ease, transform 0.2s ease; } .ds-btn-primary:hover { background: #E85512; transform: translateY(-2px); } .ds-btn-primary:active { transform: translateY(0); } .ds-btn-primary:focus-visible { outline: 2px solid #FF641C; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary pure-white pill button for complementary actions like Get a Quote or Contact Us.",
+      "html": "<button class=\"ds-btn-secondary\">Get a Quote</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; color: #172B3A; font-family: Poppins, sans-serif; font-size: 14px; font-weight: 600; padding: 14px 28px; border: 1px solid rgba(23, 43, 58, 0.15); border-radius: 9999px; cursor: pointer; transition: border-color 0.2s ease, color 0.2s ease; } .ds-btn-secondary:hover { border-color: #FF641C; color: #FF641C; } .ds-btn-secondary:active { background: #F2F8FC; } .ds-btn-secondary:focus-visible { outline: 2px solid #FF641C; outline-offset: 2px; }"
+    },
+    {
+      "name": "Frosted Glass Service Card",
+      "kind": "card",
+      "refersTo": "glass-card",
+      "description": "Standard glassmorphic capability card with numbered index, icon badge, and Learn More link.",
+      "html": "<div class=\"ds-glass-card\"><div class=\"ds-card-top\"><span class=\"ds-icon-box\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/><path d=\"M15 18H9\"/><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/></svg></span><span class=\"ds-card-num\">01</span></div><h3 class=\"ds-card-title\">Road Transportation</h3><p class=\"ds-card-body\">Scheduled FTL and PTL movement linking industrial zones to major ports and commercial gateways.</p></div>",
+      "css": ".ds-glass-card { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); border: 1px solid rgba(176, 216, 235, 0.55); border-radius: 16px; padding: 28px; box-shadow: 0 12px 32px -12px rgba(23, 43, 58, 0.08); transition: box-shadow 0.2s ease; } .ds-glass-card:hover { box-shadow: 0 18px 40px -18px rgba(23, 43, 58, 0.14); } .ds-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; } .ds-icon-box { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; background: #F2F8FC; color: #FF641C; border: 1px solid rgba(176, 216, 235, 0.6); } .ds-card-num { font-family: Poppins, sans-serif; font-size: 12px; font-weight: 600; color: rgba(104, 119, 131, 0.6); } .ds-card-title { font-family: Poppins, sans-serif; font-size: 20px; font-weight: 700; color: #172B3A; margin: 0 0 10px 0; } .ds-card-body { font-family: Poppins, sans-serif; font-size: 14px; line-height: 1.625; color: #687783; margin: 0; }"
+    },
+    {
+      "name": "Enquiry Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Soft Frost Blue form input shifting to crisp white with Racing Orange focus ring.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\">PICKUP LOCATION</label><input class=\"ds-input\" type=\"text\" placeholder=\"e.g. Origin Warehouse, Bangalore\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; } .ds-label { font-family: Poppins, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #172B3A; } .ds-input { font-family: Poppins, sans-serif; font-size: 14px; color: #172B3A; background: rgba(242, 248, 252, 0.5); border: 1px solid #B0D8EB; border-radius: 12px; padding: 12px 16px; transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease; } .ds-input:focus { outline: none; background: #FFFFFF; border-color: #FF641C; box-shadow: 0 0 0 3px rgba(255, 100, 28, 0.18); }"
+    },
+    {
+      "name": "Frosted Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar-scrolled",
+      "description": "Sticky translucent glassmorphic top bar with official STEDEX wordmark and orange active underline.",
+      "html": "<header class=\"ds-nav\"><div class=\"ds-nav-brand\"><svg width=\"28\" height=\"30\" viewBox=\"0 0 100 104\" fill=\"none\"><path d=\"M 76 8 H 63 L 23 42 L 45 62 H 58 L 36 42 Z\" fill=\"#0B285A\"/><path d=\"M 24 96 H 37 L 77 62 L 55 42 H 42 L 64 62 Z\" fill=\"#0B285A\"/></svg><span class=\"ds-nav-title\">STEDEX</span></div><nav class=\"ds-nav-links\"><a class=\"ds-nav-link ds-nav-active\" href=\"#\">Home</a><a class=\"ds-nav-link\" href=\"#\">Services</a><a class=\"ds-nav-link\" href=\"#\">Contact</a></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; padding: 12px 32px; background: rgba(255, 255, 255, 0.86); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(176, 216, 235, 0.45); box-shadow: 0 8px 30px -14px rgba(23, 43, 58, 0.1); } .ds-nav-brand { display: inline-flex; align-items: center; gap: 10px; } .ds-nav-title { font-family: Poppins, sans-serif; font-size: 18px; font-weight: 700; letter-spacing: 0.16em; color: #0B285A; } .ds-nav-links { display: flex; align-items: center; gap: 16px; } .ds-nav-link { position: relative; font-family: Poppins, sans-serif; font-size: 14px; font-weight: 500; color: rgba(23, 43, 58, 0.85); text-decoration: none; padding: 8px 12px; transition: color 0.2s ease; } .ds-nav-link:hover { color: #172B3A; } .ds-nav-active { color: #FF641C; font-weight: 600; border-bottom: 2.5px solid #FF641C; }"
+    },
+    {
+      "name": "Network Explorer Tab Chip",
+      "kind": "chip",
+      "refersTo": "glass-card",
+      "description": "Operational tier selector tab inside the Interactive Network Explorer widget.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab ds-tab-active\">Global Trade Lanes</button><button class=\"ds-tab\">Express Line-Haul</button></div>",
+      "css": ".ds-tabs { display: flex; gap: 8px; } .ds-tab { font-family: Poppins, sans-serif; font-size: 13px; font-weight: 600; padding: 10px 16px; border-radius: 12px; background: #F2F8FC; color: #687783; border: 1px solid rgba(176, 216, 235, 0.5); cursor: pointer; transition: color 0.2s ease, background-color 0.2s ease; } .ds-tab:hover { color: #172B3A; } .ds-tab-active { background: #172B3A; color: #FFFFFF; border-color: #172B3A; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Glass Corridor",
+    "overview": "STEDEX Logistics LLP is presented as an open, daylight-bright international logistics corridor built on clarity, operational precision, and calm authority. Pure white surfaces carry the entire experience, cooled by restrained washes of powder blue and punctuated by disciplined racing-orange directional signals that draw the eye straight toward service exploration and quotation actions.\n\nEvery surface stays purposefully still and scannable: real logistics photography sits unencumbered inside crisp frames without scroll-driven truck tracks, parallax image motion, or looping SVG animations. Frosted glass panels create subtle architectural depth for cards, navigation, and interactive controls while preserving high contrast and effortless readability across global enterprise evaluations.",
+    "keyCharacteristics": [
+      "Daylight-dominant Pure White canvas paired with cool Powder Ice atmospheric washes",
+      "Layered frosted glassmorphism with crisp hairline borders and soft ambient depth",
+      "Single-family geometric Poppins typography anchored by wide-tracked uppercase eyebrow labels",
+      "Calm, static photography and direct interactive flows from capabilities into quotation intake"
+    ],
+    "rules": [
+      {
+        "name": "The Daylight Dominance Rule",
+        "body": "Pure White (`#FFFFFF`) and Frost Blue (`#F2F8FC`) must account for the clear majority of every viewport; never flood full pages or large hero sections in Signal Racing Orange (`#FF641C`) or dark navy outside the footer.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signal Discipline Rule",
+        "body": "Signal Racing Orange (`#FF641C`) is strictly a navigational and conversion signal—use it for primary action pills, active indicators, and small directional markers rather than decorative large blocks.",
+        "section": "colors"
+      },
+      {
+        "name": "The Calm Canvas Rule",
+        "body": "Depth comes from translucency and soft ambient shadows over light mesh washes—avoid stacked heavy drop shadows, neon glows, or floating overlapping badges over photography.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep Pure White (`#FFFFFF`) and Frost Blue (`#F2F8FC`) as the dominant visual surfaces across every page.",
+      "Do reserve Signal Racing Orange (`#FF641C`) strictly for primary CTAs, active navigation indicators, status dots, and key interactive controls.",
+      "Do render all photography (`hero-highway.jpg`, `warehouse-hub.jpg`, `hero-truck.jpg`, `last-mile-delivery.jpg`) calmly and statically without parallax or looping SVG animations.",
+      "Do preserve `prefers-reduced-motion` support and clean, non-fabricated placeholder handling until official company metrics and contact details are confirmed."
+    ],
+    "donts": [
+      "Don't add scroll-driven truck routes, animated SVG dashes, or parallax motion inside image columns.",
+      "Don't turn full sections dark (other than the Deep Harbor Navy `#172B3A` footer) or flood backgrounds with orange.",
+      "Don't use domestic-only or `\"Pan-India\"` terminology in UI copy; maintain global logistics and international trade-lane positioning with Bangalore, Karnataka, India as headquarters.",
+      "Don't float stat cards or decorative icon badges awkwardly over photographic edges."
+    ]
+  }
+}

@@ -12,7 +12,7 @@ export const BRAND = {
   altHeadline: 'Your Cargo. Our Commitment. Delivered.',
   location: 'Bangalore, Karnataka, India',
   shortDesc:
-    'Dependable road transportation, warehousing, and supply chain coordination from Bangalore across India.',
+    'Global freight management, road transportation, warehousing, and end-to-end supply chain coordination headquartered in Bangalore.',
   copyrightYear: new Date().getFullYear(),
 };
 
@@ -49,27 +49,27 @@ export const NAV_LINKS = [
 export const PLACEHOLDER_STATS = [
   {
     id: 'coverage',
-    value: 'Pan-India',
-    label: 'Corridor Reach',
-    note: 'Originating from Bangalore',
+    value: 'Global Reach',
+    label: 'International Trade Lanes',
+    note: 'Connected freight corridors',
   },
   {
     id: 'ontime',
-    value: 'FTL & PTL',
-    label: 'Flexible Fleet Loads',
-    note: 'Scalable dispatch capacity',
+    value: 'FTL & Multimodal',
+    label: 'Flexible Cargo Capacity',
+    note: 'Scalable dispatch network',
   },
   {
     id: 'hub',
     value: 'Bangalore',
-    label: 'Primary Operations Hub',
+    label: 'Global Operations HQ',
     note: 'Karnataka, India',
   },
   {
     id: 'support',
     value: 'Direct Desk',
     label: 'Milestone Coordination',
-    note: 'Pickup through handover',
+    note: 'Origin through delivery',
   },
 ];
 
@@ -79,15 +79,15 @@ export const SERVICES_DATA = [
     slug: 'road-transportation',
     title: 'Road Transportation',
     shortDesc:
-      'Scheduled full-truckload (FTL) and part-truckload (PTL) movement linking Bangalore industrial zones to key national corridors.',
+      'Scheduled full-truckload (FTL) and part-truckload (PTL) movement linking industrial zones to major ports and commercial gateways.',
     fullDesc:
-      'STEDEX runs structured, punctual road transportation built around route predictability and cargo protection. Whether moving regular commercial freight or time-bound interstate loads out of Bangalore, our dispatch team tracks every leg from loading bay to unloading dock.',
+      'STEDEX runs structured, punctual road transportation built around route predictability and cargo protection. Whether moving regular commercial freight or time-bound gateway cargo out of Bangalore, our dispatch team tracks every leg from loading bay to unloading dock.',
     iconName: 'Truck',
     imageKey: 'freightFleet',
     cardTheme: 'white',
     benefits: [
       'Full-Truckload (FTL) and Part-Truckload (PTL) matching cargo volume',
-      'Planned highway corridors from Bangalore across Karnataka and interstate lanes',
+      'Planned highway corridors connecting manufacturing hubs, ports, and commercial gateways',
       'Structured transit schedules with milestone updates along the route',
       'Standardized loading inspections and weather-safe tarpaulin/container protection',
     ],
@@ -241,7 +241,7 @@ export const MILESTONES_DATA = [
     code: 'IN TRANSIT',
     title: 'Moving your cargo with precision.',
     description:
-      'Engineered highway corridors and disciplined transit oversight keep freight moving smoothly across Bangalore and national lanes.',
+      'Engineered highway corridors and disciplined transit oversight keep freight moving smoothly across global and regional trade lanes.',
     badge: 'Active Corridor',
     threshold: 0.64,
   },
@@ -265,7 +265,7 @@ export const FAQ_DATA = [
   {
     question: 'Where is STEDEX located?',
     answer:
-      'STEDEX is based in Bangalore, Karnataka, India. Our operations are positioned to serve Bangalore’s industrial and commercial corridors as well as regional and interstate freight lanes.',
+      'STEDEX is headquartered in Bangalore, Karnataka, India. Our operations connect local industrial corridors to international freight gateways and global supply chain routes.',
   },
   {
     question: 'How can I request a logistics quotation?',
@@ -273,9 +273,9 @@ export const FAQ_DATA = [
       'You can request a tailored quote directly through our Contact page by clicking "Get a Quote" in the navigation bar. Share your pickup location, delivery destination, service required, and cargo details, and our team will respond promptly.',
   },
   {
-    question: 'Do you provide transportation services across India?',
+    question: 'Do you support international and cross-regional logistics routes?',
     answer:
-      'Yes. While our headquarters and primary coordination hub operate out of Bangalore, Karnataka, we support regional Karnataka routes and inter-city freight corridors across India based on your consignment requirements.',
+      'Yes. From our operations hub in Bangalore, Karnataka, India, we coordinate regional freight corridors, port/gateway connections, and international supply chain workflows tailored to your cargo requirements.',
   },
   {
     question: 'Do you provide warehousing solutions?',
