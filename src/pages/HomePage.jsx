@@ -32,18 +32,22 @@ export default function HomePage() {
       />
 
       {/* ==================== SECTION 1: FULL-SCREEN HERO BANNER ==================== */}
-      <section className="relative min-h-screen min-h-[100svh] flex items-center overflow-hidden bg-[#F2F8FC] dark:bg-[#0B1520] pt-24 pb-16 sm:pt-28 sm:pb-20 border-b border-[#B0D8EB]/40 dark:border-[#B0D8EB]/15">
+      <section className="relative min-h-screen min-h-[100svh] flex items-start md:items-center overflow-hidden bg-[#F2F8FC] dark:bg-[#0B1520] pt-24 pb-16 sm:pt-28 sm:pb-20 border-b border-[#B0D8EB]/40 dark:border-[#B0D8EB]/15">
         {/* Full-Bleed Multimodal Port, Cargo Aircraft & Warehouse Hub Banner */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img
-            src={IMAGES.heroBanner}
-            alt="STEDEX Logistics LLP global air freight, sea freight, and warehousing hub"
-            fetchPriority="high"
-            className="h-full w-full object-cover object-center"
-          />
-          {/* Subtle readability feather only on the far-left copy zone */}
-          <div className="absolute inset-0 bg-gradient-to-r from-white/75 via-white/30 via-36% to-transparent dark:from-[#0B1520]/90 dark:via-[#0B1520]/55 dark:to-transparent" />
-          <div className="absolute inset-0 bg-white/35 dark:bg-[#0B1520]/50 lg:hidden" />
+          <picture className="block h-full w-full">
+            <source media="(max-width: 767px)" srcSet={IMAGES.heroBannerMobile} />
+            <img
+              src={IMAGES.heroBanner}
+              alt="STEDEX Logistics LLP global air freight, sea freight, and warehousing hub"
+              fetchPriority="high"
+              className="h-full w-full object-cover object-bottom md:object-center"
+            />
+          </picture>
+          {/* Mobile top-down sky feather so copy stays crisp while port & warehouse stay vivid below */}
+          <div className="absolute inset-0 bg-gradient-to-b from-white/92 via-white/70 via-50% to-transparent dark:from-[#0B1520]/92 dark:via-[#0B1520]/70 dark:to-transparent md:hidden" />
+          {/* Tablet & Desktop subtle left-side readability feather */}
+          <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-white/78 via-white/35 via-40% to-transparent dark:from-[#0B1520]/90 dark:via-[#0B1520]/55 dark:to-transparent" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">

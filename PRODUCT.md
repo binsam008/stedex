@@ -54,6 +54,7 @@ Success means qualified B2B enquiries with complete route context (service requi
 
 - `src/assets/images/stedex-logo.jpg` — Official STEDEX Logistics LLP logo.
 - `src/assets/images/hero-banner.jpg` — Blue-centric multimodal hero banner showing Air Freight, Sea Freight, and Warehousing together.
+- `src/assets/images/Skyway Over the Container Port.png` — Vertical/portrait mobile hero banner showing Air Freight, Sea Freight, and coastal Warehousing together.
 - `src/assets/images/hero-branded-bg.jpg` — Branded STEDEX Logistics LLP freight truck at an international cargo port.
 - `src/assets/images/hero-highway.jpg` — Highway freight truck photograph.
 - `src/assets/images/hero-truck.jpg` — Studio freight truck photograph.
