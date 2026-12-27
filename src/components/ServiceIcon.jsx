@@ -1,5 +1,7 @@
 import React from 'react';
 import {
+  Plane,
+  Ship,
   Truck,
   Route,
   Warehouse,
@@ -15,6 +17,8 @@ import {
 } from 'lucide-react';
 
 const ICON_MAP = {
+  Plane,
+  Ship,
   Truck,
   Route,
   Warehouse,
@@ -30,6 +34,6 @@ const ICON_MAP = {
 };
 
 export default function ServiceIcon({ name, className = 'w-6 h-6', strokeWidth = 1.9 }) {
-  const Icon = ICON_MAP[name] || Truck;
+  const Icon = ICON_MAP[name] || Plane;
   return <Icon className={className} strokeWidth={strokeWidth} aria-hidden="true" />;
 }

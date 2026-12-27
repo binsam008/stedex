@@ -15,7 +15,7 @@ Their primary job on the site is to verify STEDEX's core logistics capabilities,
 
 ## Product Purpose
 
-STEDEX Logistics LLP's public web presence introduces the company's end-to-end logistics, freight management, warehousing, and supply chain capabilities—enabling prospective business partners to assess service fit and request tailored shipping quotations through a structured intake flow.
+STEDEX Logistics LLP's public web presence introduces the company's primary logistics services—**Air Freight**, **Sea Freight (FCL & LCL)**, and **Warehousing & Storage**—supported by ground/port transport and freight management, enabling business partners to assess capabilities and request shipping quotations.
 
 Success means qualified B2B enquiries with complete route context (service required, pickup location, delivery location, cargo details) reaching the Bangalore operations desk.
 
@@ -27,8 +27,8 @@ Success means qualified B2B enquiries with complete route context (service requi
 
 - **Evaluation Context:** Reviewed by supply chain, procurement, and operations stakeholders across desktop and mobile before initiating freight trials or recurring contracts.
 - **Core Workflows:**
-  - Reviewing six core services: Road Transportation, Freight Management, Warehousing & Storage, Supply Chain Solutions, Last-Mile Delivery, and Customized Logistics.
-  - Understanding the four operational stages: Pickup, Warehouse, In Transit, and Delivery.
+  - Reviewing six services led by STEDEX's three main pillars: **Air Freight**, **Sea Freight**, and **Warehousing & Storage**, alongside Road & Port Transport, Freight Management, and Customized Logistics.
+  - Understanding the four operational stages: Pickup, Warehouse, Air & Sea Freight, and Delivery.
   - Submitting shipment quotations via `/contact#quote` (also pre-fillable via query parameters from service detail pages and the Network Explorer).
   - Resolving common operational questions via `/faq`.
 
@@ -37,7 +37,11 @@ Success means qualified B2B enquiries with complete route context (service requi
 - **Routes:** `/` (Home), `/about` (About), `/services` (Services), `/contact` (Contact & Quote Form), `/faq` (FAQ).
 - **Enquiry Submission:** Client-side validated 8-field form wired via `src/services/contactApi.js` (`VITE_CONTACT_API_URL` environment variable for live backend integration; preview fallback when unset).
 - **Global Recognition Terminology:** Copy and metadata must reflect global logistics and international trade-lane positioning—avoid domestic-only or `"Pan-India"` phrasing while retaining **Bangalore, Karnataka, India** as headquarters.
-- **Undecided / Pending Official Facts (Do Not Fabricate):** Street address, phone number, email address, map coordinates, founding history, certifications, and quantitative fleet/SLA metrics remain editable placeholders in `src/data/siteConfig.js` until officially provided.
+- **Confirmed Official Contact Details:**
+  - **Address:** 3rd Floor, 7th Main Road, Appareddy Palya, Oppo. Ambedkar College Ground, Indiranagar, Bangalore, Karnataka – 560038, India
+  - **Email:** `connect@stedexlogistics.com`
+  - **Phone:** `+91 8714002443`
+- **Undecided / Pending Official Facts (Do Not Fabricate):** Exact map coordinates, founding history, certifications, and quantitative fleet/SLA metrics remain editable placeholders in `src/data/siteConfig.js` until officially provided.
 
 ## Brand Commitments
 
@@ -49,9 +53,11 @@ Success means qualified B2B enquiries with complete route context (service requi
 ## Evidence on Hand
 
 - `src/assets/images/stedex-logo.jpg` — Official STEDEX Logistics LLP logo.
+- `src/assets/images/hero-banner.jpg` — Blue-centric multimodal hero banner showing Air Freight, Sea Freight, and Warehousing together.
+- `src/assets/images/hero-branded-bg.jpg` — Branded STEDEX Logistics LLP freight truck at an international cargo port.
 - `src/assets/images/hero-highway.jpg` — Highway freight truck photograph.
 - `src/assets/images/hero-truck.jpg` — Studio freight truck photograph.
-- `src/assets/images/warehouse-hub.jpg` — Warehousing and fulfillment center photograph.
+- `src/assets/images/warehouse-hub.png` — Warehousing and fulfillment center photograph.
 - `src/assets/images/last-mile-delivery.jpg` — Urban last-mile delivery van photograph.
 - **Absences (Do Not Fabricate):** No verified customer testimonials, case studies, certifications, press mentions, or exact fleet/facility counts are on hand.
 

@@ -2,8 +2,10 @@ import React from 'react';
 import { IMAGES } from '../data/images';
 
 const IMAGE_MAP = {
+  heroBanner: IMAGES.heroBanner,
   heroTruck: IMAGES.heroTruck,
   heroHighway: IMAGES.heroHighway,
+  heroBranded: IMAGES.heroBranded,
   warehouseHub: IMAGES.warehouseHub,
   lastMile: IMAGES.lastMile,
   freightFleet: IMAGES.heroTruck,
