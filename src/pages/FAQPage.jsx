@@ -67,9 +67,9 @@ export default function FAQPage() {
 
       <PageHero
         breadcrumb="FAQ"
-        title="Help Articles &"
-        highlight="Common Questions."
-        description="Scannable answers on how STEDEX handles air freight, sea freight, warehousing, and shipping quotations."
+        title="Clear Answers for"
+        highlight="Seamless Supply Chains."
+        description="Scannable guides on how STEDEX executes steady air freight, sea freight, warehousing, and shipping quotations."
       />
 
       <section className="bg-white dark:bg-[#0B1520] py-14 sm:py-20">

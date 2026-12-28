@@ -27,46 +27,42 @@ export default function HomePage() {
   return (
     <>
       <PageMeta
-        title="STEDEX Logistics LLP — Air Freight, Sea Freight & Warehousing"
-        description="Headquartered in Bangalore, STEDEX specializes in air freight, sea freight, and warehousing—moving your business cargo safely across global trade routes."
+        title="STEDEX Logistics LLP — Steady Moves for Seamless Supply Chains"
+        description="STEDEX keeps international supply chains moving steadily through coordinated air freight, ocean shipping, and ready-to-dispatch warehousing."
       />
 
-      {/* ==================== SECTION 1: FULL-SCREEN HERO BANNER ==================== */}
-      <section className="relative min-h-screen min-h-[100svh] flex items-start md:items-center overflow-hidden bg-[#F2F8FC] dark:bg-[#0B1520] pt-24 pb-16 sm:pt-28 sm:pb-20 border-b border-[#B0D8EB]/40 dark:border-[#B0D8EB]/15">
-        {/* Full-Bleed Multimodal Port, Cargo Aircraft & Warehouse Hub Banner */}
-        <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <picture className="block h-full w-full">
-            <source media="(max-width: 767px)" srcSet={IMAGES.heroBannerMobile} />
-            <img
-              src={IMAGES.heroBanner}
-              alt="STEDEX Logistics LLP global air freight, sea freight, and warehousing hub"
-              fetchPriority="high"
-              className="h-full w-full object-cover object-bottom md:object-center"
-            />
-          </picture>
-          {/* Mobile top-down sky feather so copy stays crisp while port & warehouse stay vivid below */}
-          <div className="absolute inset-0 bg-gradient-to-b from-white/92 via-white/70 via-50% to-transparent dark:from-[#0B1520]/92 dark:via-[#0B1520]/70 dark:to-transparent md:hidden" />
-          {/* Tablet & Desktop subtle left-side readability feather */}
-          <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-white/78 via-white/35 via-40% to-transparent dark:from-[#0B1520]/90 dark:via-[#0B1520]/55 dark:to-transparent" />
+      {/* ==================== SECTION 1: HERO BANNER ==================== */}
+      <section className="relative md:min-h-[100svh] md:flex md:items-center overflow-hidden bg-gradient-to-b from-[#F2F8FC] via-white to-white dark:from-[#0F1E2E] dark:via-[#0B1520] dark:to-[#0B1520] pt-24 pb-10 sm:pt-28 md:pb-20 border-b border-[#B0D8EB]/40 dark:border-[#B0D8EB]/15">
+        {/* Desktop & Tablet Full-Bleed Multimodal Banner */}
+        <div className="pointer-events-none hidden md:block absolute inset-0 overflow-hidden">
+          <img
+            src={IMAGES.heroBanner}
+            alt="STEDEX Logistics LLP global air freight, sea freight, and warehousing hub"
+            fetchPriority="high"
+            className="h-full w-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-white/78 via-white/35 via-40% to-transparent dark:from-[#0B1520]/90 dark:via-[#0B1520]/55 dark:to-transparent" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">
           <div className="max-w-xl space-y-5">
-            <h1 className="text-4xl font-bold leading-[1.06] tracking-[-0.03em] text-[#172B3A] dark:text-white sm:text-5xl lg:text-[58px]">
-              Moving Logistics{' '}
-              <span className="text-[#155EEF] dark:text-[#60A5FA]">Forward.</span>
+            <h1 className="text-[40px] font-bold leading-[1.06] tracking-[-0.03em] text-[#172B3A] dark:text-white sm:text-5xl lg:text-[56px]">
+              Steady Moves for{' '}
+              <span className="text-[#155EEF] dark:text-[#60A5FA]">
+                Seamless Supply Chains.
+              </span>
             </h1>
 
-            <p className="max-w-lg text-base leading-relaxed text-[#172B3A]/85 dark:text-[#DCE8F5] sm:text-lg">
-              Headquartered in Bangalore, STEDEX specializes in air freight, sea
-              freight, and warehousing—moving your business cargo safely across
-              global trade routes.
+            <p className="max-w-lg text-[17px] leading-[1.58] text-[#172B3A]/90 dark:text-[#DCE8F5] sm:text-lg sm:leading-relaxed">
+              STEDEX keeps international supply chains moving steadily through
+              coordinated air freight, ocean shipping, and ready-to-dispatch
+              warehousing.
             </p>
 
-            <div className="flex flex-wrap items-center gap-3.5 pt-1">
+            <div className="flex flex-wrap items-center gap-3 sm:gap-3.5 pt-1">
               <Link
                 to="/services"
-                className="inline-flex items-center gap-2 rounded-full bg-[#155EEF] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_12px_28px_-8px_rgba(23,43,58,0.22)] transition-colors duration-200 hover:bg-[#0E46BA] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#155EEF] focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#0B1520]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#155EEF] px-6 py-3.5 sm:px-7 sm:py-3.5 text-sm sm:text-[15px] font-semibold text-white shadow-[0_12px_28px_-8px_rgba(23,43,58,0.22)] transition-colors duration-200 hover:bg-[#0E46BA] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#155EEF] focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#0B1520]"
               >
                 <span>Explore Our Services</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -74,19 +70,29 @@ export default function HomePage() {
 
               <Link
                 to="/contact#quote"
-                className="inline-flex items-center rounded-full border border-[#172B3A]/20 dark:border-white/25 bg-white/90 dark:bg-[#0B1520]/80 px-7 py-3.5 text-sm font-semibold text-[#172B3A] dark:text-white transition-colors duration-200 hover:border-[#155EEF] hover:text-[#155EEF] dark:hover:border-[#60A5FA] dark:hover:text-[#60A5FA] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#155EEF] focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#0B1520]"
+                className="inline-flex items-center rounded-full border border-[#172B3A]/20 dark:border-white/25 bg-white/95 dark:bg-[#0B1520]/85 px-6 py-3.5 sm:px-7 sm:py-3.5 text-sm sm:text-[15px] font-semibold text-[#172B3A] dark:text-white transition-colors duration-200 hover:border-[#155EEF] hover:text-[#155EEF] dark:hover:border-[#60A5FA] dark:hover:text-[#60A5FA] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#155EEF] focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#0B1520]"
               >
                 Get a Quote
               </Link>
             </div>
 
-            <p className="pt-1 text-sm font-semibold text-[#172B3A]/80 dark:text-[#CFE0F0]">
+            <p className="pt-1 text-sm font-semibold text-[#172B3A]/85 dark:text-[#CFE0F0]">
               Air Freight
               <span aria-hidden="true" className="mx-2 text-[#155EEF] dark:text-[#60A5FA]">·</span>
               Sea Freight
               <span aria-hidden="true" className="mx-2 text-[#155EEF] dark:text-[#60A5FA]">·</span>
               Warehousing
             </p>
+          </div>
+
+          {/* Mobile Cropped Visual Frame (Airplane, Container Port & Warehouse below text) */}
+          <div className="mt-7 overflow-hidden rounded-3xl border border-[#B0D8EB]/60 dark:border-[#B0D8EB]/20 shadow-[0_20px_50px_-22px_rgba(23,43,58,0.2)] dark:shadow-[0_20px_50px_-22px_rgba(0,0,0,0.65)] md:hidden">
+            <img
+              src={IMAGES.heroBannerMobile}
+              alt="STEDEX Logistics LLP air freight, ocean port, and warehousing hub"
+              fetchPriority="high"
+              className="aspect-[10/11] w-full object-cover object-[center_52%]"
+            />
           </div>
         </div>
       </section>
@@ -97,10 +103,10 @@ export default function HomePage() {
           <Reveal>
             <div className="mb-12 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
               <h2 className="max-w-xl text-3xl font-bold tracking-tight text-[#172B3A] dark:text-white sm:text-4xl">
-                From Pickup to Proof of Delivery
+                Four Steady Stages From Pickup to Delivery
               </h2>
               <p className="max-w-md text-sm text-[#687783] dark:text-[#A8BDCF]">
-                Four clear operational stages keep every consignment accountable from origin dock to final handover.
+                One seamless workflow keeps every consignment predictable from origin dock to final handover.
               </p>
             </div>
           </Reveal>
@@ -156,20 +162,22 @@ export default function HomePage() {
             <div className="lg:col-span-6 space-y-6">
               <Reveal>
                 <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] dark:text-white sm:text-4xl lg:leading-[1.16]">
-                  Logistics Built Around Your Business.
+                  Steady Execution Built Around Your Supply Chain.
                 </h2>
               </Reveal>
 
               <p className="text-base leading-relaxed text-[#687783] dark:text-[#B8CAE0]">
-                Headquartered in{' '}
+                {BRAND.legalName} delivers steady moves for seamless supply
+                chains—unifying international air freight, ocean shipping, and
+                ready-to-dispatch warehousing from our headquarters in{' '}
                 <strong className="font-semibold text-[#172B3A] dark:text-white">
                   Bangalore, Karnataka
                 </strong>
-                , {BRAND.legalName} focuses on air freight, sea freight, and warehousing—helping businesses ship internationally and store cargo under one team.
+                .
               </p>
 
               <p className="text-base leading-relaxed text-[#687783] dark:text-[#B8CAE0]">
-                From origin pickup and warehouse consolidation to air and ocean transit, we keep your schedule clear and your goods protected at every step.
+                By connecting origin pickup, clean warehouse staging, and scheduled air and ocean departures, we eliminate fragmented handoffs and keep inventory moving on time.
               </p>
 
               <div className="grid grid-cols-2 gap-4 pt-1">
@@ -211,10 +219,10 @@ export default function HomePage() {
           <Reveal>
             <div className="mb-12 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
               <h2 className="max-w-xl text-3xl font-bold tracking-tight text-[#172B3A] dark:text-white sm:text-4xl">
-                End-to-End Cargo &amp; Supply Chain Solutions
+                Seamless Cargo &amp; Supply Chain Solutions
               </h2>
               <p className="max-w-md text-sm text-[#687783] dark:text-[#A8BDCF]">
-                Air freight, sea freight, warehousing, and ground support built for growing businesses.
+                Air freight, sea freight, warehousing, and ground support engineered for steady global trade.
               </p>
             </div>
           </Reveal>
@@ -264,10 +272,10 @@ export default function HomePage() {
           <Reveal>
             <div className="mb-12 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
               <h2 className="max-w-xl text-3xl font-bold tracking-tight text-[#172B3A] dark:text-white sm:text-4xl">
-                Why Businesses Move With STEDEX.
+                Why Supply Chains Move Steadily With STEDEX.
               </h2>
               <p className="max-w-md text-sm text-[#687783] dark:text-[#A8BDCF]">
-                {BRAND.altHeadline} Simple, reliable logistics backed by clear updates and safe handling.
+                {BRAND.altHeadline} Disciplined coordination backed by clear updates and careful handling.
               </p>
             </div>
           </Reveal>

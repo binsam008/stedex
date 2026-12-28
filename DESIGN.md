@@ -1,6 +1,6 @@
 ---
 name: "STEDEX Logistics LLP"
-description: "Moving Logistics Forward — bright, daylight-driven blue-centric global logistics design system."
+description: "Steady Moves for Seamless Supply Chains — bright, daylight-driven blue-centric global logistics design system."
 colors:
   pure-white: "#FFFFFF"
   powder-ice: "#B0D8EB"
@@ -137,7 +137,7 @@ The palette establishes international freight authority through pure white domin
 **Display / Body / Label-Mono Fonts:** `Poppins, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif` powers every role across the site, delivering friendly geometric precision for air freight, sea freight, and warehousing content.
 
 ### Hierarchy
-- **Display** (`700`, `62px` / `3.875rem` on desktop, `1.06` line-height, `-0.025em` tracking): Reserved for the Home Hero headline (`Moving Logistics Forward.`).
+- **Display** (`700`, `62px` / `3.875rem` on desktop, `1.06` line-height, `-0.025em` tracking): Reserved for the Home Hero headline (`Steady Moves for Seamless Supply Chains.`).
 - **Headline** (`700`, `36px` / `2.25rem` on `sm`+, `1.15` line-height, `-0.02em` tracking): Section titles and subpage `PageHero` headings.
 - **Title** (`700`, `20px` / `1.25rem`, `1.3` line-height, `-0.01em` tracking): Service card titles, process milestone headings, and panel headers.
 - **Body** (`400`, `16px` / `1rem`, `1.625` line-height, `0em` tracking): Long-form descriptions, benefit lists, FAQ answers, and form inputs.

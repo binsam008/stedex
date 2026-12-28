@@ -4,8 +4,8 @@ import { ArrowRight } from 'lucide-react';
 import Reveal from './Reveal';
 
 export default function CTASection({
-  headline = "Let's Move Your Business Forward.",
-  supportingText = 'Looking for a reliable logistics partner? Let’s discuss your transportation requirements.',
+  headline = 'Keep Your Supply Chain Moving Steadily.',
+  supportingText = 'Looking for a reliable global partner across air, ocean, and warehousing? Let’s plan your next move smoothly.',
   primaryLabel = 'Get a Quote',
   primaryTo = '/contact#quote',
   secondaryLabel = 'Contact Us',

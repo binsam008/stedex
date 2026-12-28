@@ -146,9 +146,9 @@ export default function ContactPage() {
 
       <PageHero
         breadcrumb="Contact"
-        title="Get a Shipping Quote"
-        highlight="Quickly."
-        description="Tell us where your goods need to go and what service you need. Our Bangalore team will reply with a clear plan."
+        title="Keep Your Supply Chain"
+        highlight="Moving Steadily."
+        description="Share where your cargo needs to go and which service you require. Our operations team responds promptly with a clear, seamless plan."
       />
 
       <section id="quote" className="bg-white dark:bg-[#0B1520] py-16 sm:py-24">

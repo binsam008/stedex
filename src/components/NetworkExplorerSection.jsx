@@ -213,10 +213,10 @@ export default function NetworkExplorerSection() {
           <div className="mb-10 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div className="max-w-xl space-y-2">
               <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] dark:text-white sm:text-4xl">
-                Three Core Pillars. One Accountable Team.
+                Three Core Pillars. One Seamless Supply Chain.
               </h2>
               <p className="text-sm sm:text-base text-[#687783] dark:text-[#A8BDCF]">
-                Explore how STEDEX handles air freight, sea freight, and warehousing from Bangalore to global destinations.
+                See how STEDEX connects global air freight, ocean shipping, and ready-to-dispatch warehousing across international corridors.
               </p>
             </div>
 

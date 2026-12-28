@@ -99,8 +99,8 @@ export default function Footer() {
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#155EEF]" aria-hidden="true" />
                 <div>
-                  <p className="font-medium text-white">{CONTACT_INFO.cityRegion}</p>
-                  <p className="mt-0.5 text-xs text-white/60">{CONTACT_INFO.streetAddress}</p>
+                  {/* <p className="font-medium text-white">{CONTACT_INFO.}</p> */}
+                  <p className="mt-0.5 text-xs text-white">{CONTACT_INFO.streetAddress}</p>
                 </div>
               </li>
               <li className="flex items-center gap-2.5">

@@ -27,15 +27,15 @@ export default function ServicesPage() {
   return (
     <>
       <PageMeta
-        title="Air Freight, Sea Freight & Warehousing Services | STEDEX Logistics LLP"
-        description="Explore STEDEX services: Air Freight, Sea Freight (FCL & LCL), Warehousing & Storage, Road & Port Transport, Freight Management, and Customized Logistics."
+        title="Services for Seamless Supply Chains | STEDEX Logistics LLP"
+        description="Explore STEDEX services built for steady supply chains: Air Freight, Sea Freight (FCL & LCL), Warehousing & Storage, Road & Port Transport, and Freight Management."
       />
 
       <PageHero
         breadcrumb="Services"
-        title="Our Services"
-        highlight="Global Logistics"
-        description="Dedicated global air cargo, ocean container shipping, and secure storage—supported by ground pickup and end-to-end freight management."
+        title="Services Built for"
+        highlight="Seamless Supply Chains."
+        description="Dedicated global air cargo, ocean container shipping, and organized warehousing—coordinated steadily from pickup to final handover."
       />
 
       {/* Sticky Quick Jump Bar */}
@@ -131,8 +131,8 @@ export default function ServicesPage() {
       </div>
 
       <CTASection
-        headline="Need a Tailored Logistics Plan?"
-        supportingText="Tell us your pickup point, destination, and cargo profile—our Bangalore team will craft a dependable shipping plan."
+        headline="Need a Steady Plan for Your Supply Chain?"
+        supportingText="Share your origin, destination, and cargo profile—our logistics team will craft a seamless air, ocean, or warehousing workflow."
       />
     </>
   );

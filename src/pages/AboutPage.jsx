@@ -73,15 +73,15 @@ export default function AboutPage() {
   return (
     <>
       <PageMeta
-        title="About STEDEX Logistics LLP — Air Freight, Sea Freight & Warehousing"
-        description="Learn about STEDEX Logistics LLP, a Bangalore-based logistics company specializing in air freight, sea freight, and warehousing."
+        title="About STEDEX Logistics LLP — Steady Moves for Seamless Supply Chains"
+        description="STEDEX keeps international supply chains moving steadily through coordinated air freight, ocean shipping, and ready-to-dispatch warehousing."
       />
 
       <PageHero
         breadcrumb="About"
-        title="Moving Businesses Forward With"
-        highlight="Air, Sea & Storage."
-        description="Headquartered in Bangalore, STEDEX specializes in air freight, sea freight, and warehousing so your cargo moves safely worldwide."
+        title="Steady Moves for"
+        highlight="Seamless Supply Chains."
+        description="STEDEX keeps international supply chains moving steadily through coordinated air freight, ocean shipping, and ready-to-dispatch warehousing."
       />
 
       {/* Company Introduction */}
@@ -91,7 +91,7 @@ export default function AboutPage() {
             <div className="lg:col-span-6 space-y-5">
               <Reveal>
                 <h2 className="text-3xl font-bold tracking-tight text-[#172B3A] dark:text-white sm:text-4xl">
-                  Built Around Air Freight, Sea Freight &amp; Warehousing
+                  Built for Seamless Global Supply Chains
                 </h2>
               </Reveal>
               <p className="text-base leading-relaxed text-[#687783] dark:text-[#B8CAE0]">
@@ -99,10 +99,14 @@ export default function AboutPage() {
                 <strong className="font-semibold text-[#172B3A] dark:text-white">
                   {BRAND.location}
                 </strong>
-                , {BRAND.legalName} makes international and regional shipping straightforward. Our core work centers on fast air cargo, dependable sea containers, and clean warehouse storage.
+                , {BRAND.legalName} is built around one clear promise:{' '}
+                <strong className="font-semibold text-[#172B3A] dark:text-white">
+                  Steady Moves for Seamless Supply Chains.
+                </strong>{' '}
+                Our core work centers on fast air cargo, dependable sea containers, and organized warehouse storage.
               </p>
               <p className="text-base leading-relaxed text-[#687783] dark:text-[#B8CAE0]">
-                By connecting factory pickup, warehouse consolidation, and global air/sea routes under one team, we keep your schedule predictable and your cargo safe.
+                By connecting factory pickup, clean hub staging, and global air/sea routes under one steady desk, we remove bottlenecks and keep your supply chain flowing on schedule.
               </p>
 
               <div className="grid grid-cols-2 gap-4 pt-2">
@@ -151,10 +155,10 @@ export default function AboutPage() {
                   Our Mission
                 </span>
                 <h3 className="mt-2 text-2xl font-bold text-[#172B3A] dark:text-white">
-                  Delivering Certainty at Every Kilometre
+                  Steady Execution Across Every Kilometre
                 </h3>
                 <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#687783] dark:text-[#B8CAE0]">
-                  To empower global and regional enterprises from our Bangalore headquarters with seamless, punctual, and transparent logistics solutions—ensuring every shipment is handled with care, precision, and accountability from pickup to final delivery.
+                  To keep international business supply chains running seamlessly—delivering dependable air, ocean, and storage operations with clear communication from origin pickup to final handover.
                 </p>
               </div>
             </Reveal>
@@ -168,10 +172,10 @@ export default function AboutPage() {
                   Our Vision
                 </span>
                 <h3 className="mt-2 text-2xl font-bold text-[#172B3A] dark:text-white">
-                  Setting the Benchmark for Modern Logistics
+                  The Steady Backbone for Modern Trade
                 </h3>
                 <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#687783] dark:text-[#B8CAE0]">
-                  To become the most trusted logistics and supply chain partner for ambitious enterprises—recognized for technology-ready workflows, disciplined operations, and unwavering customer commitment.
+                  To be the logistics partner businesses rely on for calm, unbroken supply chain flow—trusted worldwide for disciplined transit timing, organized warehousing, and responsive people.
                 </p>
               </div>
             </Reveal>
@@ -289,8 +293,8 @@ export default function AboutPage() {
       </section>
 
       <CTASection
-        headline="Partner With STEDEX for Dependable Logistics."
-        supportingText="Connect with our Bangalore team to structure transportation and warehousing tailored to your routes."
+        headline="Keep Every Stage of Your Supply Chain Moving Steadily."
+        supportingText="Connect with our team to structure seamless global air freight, ocean shipping, and warehousing around your routes."
       />
     </>
   );

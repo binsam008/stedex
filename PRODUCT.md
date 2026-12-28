@@ -46,7 +46,7 @@ Success means qualified B2B enquiries with complete route context (service requi
 ## Brand Commitments
 
 - **Legal & Brand Name:** STEDEX / STEDEX Logistics LLP
-- **Taglines:** `"Moving Logistics Forward."` and `"Your Cargo. Our Commitment. Delivered."`
+- **Taglines:** `"Steady Moves for Seamless Supply Chains."` and `"Every Shipment. Steady. Delivered."`
 - **Brand Personality:** Professional, modern, reliable, innovative, fast, efficient, customer-focused, and globally recognized.
 - **Logo Asset:** Official interlocking geometric `"S"` mark and `STEDEX LOGISTICS LLP` lockup (`src/assets/images/stedex-logo.jpg`, rendered via `src/components/Logo.jsx`).
 

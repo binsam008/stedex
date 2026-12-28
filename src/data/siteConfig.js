@@ -8,11 +8,11 @@
 export const BRAND = {
   name: 'STEDEX',
   legalName: 'STEDEX Logistics LLP',
-  tagline: 'Moving Logistics Forward.',
-  altHeadline: 'Your Cargo. Our Commitment. Delivered.',
+  tagline: 'Steady Moves for Seamless Supply Chains.',
+  altHeadline: 'Every Shipment. Steady. Delivered.',
   location: 'Bangalore, Karnataka, India',
   shortDesc:
-    'Air freight, sea freight, and warehousing headquartered in Bangalore. Simple, reliable global cargo movement from pickup to delivery.',
+    'STEDEX keeps international supply chains moving steadily through coordinated air freight, ocean shipping, and ready-to-dispatch warehousing.',
   copyrightYear: new Date().getFullYear(),
 };
 
@@ -76,16 +76,16 @@ export const SERVICES_DATA = [
     slug: 'air-freight',
     title: 'Air Freight',
     shortDesc:
-      'Fast, dependable air cargo shipping for urgent shipments, high-value goods, and global time-sensitive orders.',
+      'Priority air cargo that keeps time-sensitive shipments moving steadily across global trade lanes.',
     fullDesc:
-      'When speed matters most, STEDEX moves your cargo by air across international and regional routes. We handle pickup, export/import paperwork coordination, airport handling, and final delivery so urgent shipments arrive on time.',
+      'When schedules leave zero margin for delay, STEDEX keeps your air cargo moving smoothly across international routes. From origin pickup and customs documentation to airport handling and final delivery, every stage stays aligned.',
     iconName: 'Plane',
     imageKey: 'heroBanner',
     cardTheme: 'white',
     benefits: [
-      'Express and standard air cargo options matched to your timeline',
-      'Door-to-airport, airport-to-airport, and door-to-door coordination',
-      'Careful handling for electronics, spares, garments, and priority goods',
+      'Express and standard air cargo matched to your supply chain pace',
+      'Seamless door-to-airport, airport-to-airport, and door-to-door handoffs',
+      'Disciplined handling for electronics, spares, garments, and priority stock',
       'Clear flight schedules and milestone updates from pickup to arrival',
     ],
   },
@@ -94,16 +94,16 @@ export const SERVICES_DATA = [
     slug: 'sea-freight',
     title: 'Sea Freight',
     shortDesc:
-      'Cost-effective Full-Container-Load (FCL) and shared-container (LCL) ocean shipping connecting major global ports.',
+      'Predictable Full-Container-Load (FCL) and shared-container (LCL) ocean shipping connecting major ports seamlessly.',
     fullDesc:
-      'Shipping larger volumes or commercial inventory worldwide? STEDEX provides reliable Full-Container-Load (FCL) and Less-than-Container-Load (LCL) sea freight—managing port handoffs, vessel bookings, and container movement smoothly.',
+      'Moving commercial inventory or bulk volumes across oceans requires steady coordination. STEDEX manages Full-Container-Load (FCL) and Less-than-Container-Load (LCL) sea freight with clean port handoffs and dependable sailing plans.',
     iconName: 'Ship',
     imageKey: 'heroBanner',
     cardTheme: 'soft-blue',
     benefits: [
-      'Full containers (FCL) for bulk cargo and shared containers (LCL) for smaller loads',
-      'Direct coordination across major international seaports and inland hubs',
-      'Clean documentation support and reliable sailing schedules',
+      'Full containers (FCL) for bulk cargo and shared containers (LCL) for flexible loads',
+      'Coordinated port handoffs connecting inland hubs with major global seaports',
+      'Clean shipping paperwork and dependable vessel cut-off planning',
       'Sealed container protection from origin loading to destination port',
     ],
   },
@@ -112,17 +112,17 @@ export const SERVICES_DATA = [
     slug: 'warehousing-storage',
     title: 'Warehousing & Storage',
     shortDesc:
-      'Clean, secure storage facilities to hold inventory, consolidate air and sea cargo, and dispatch orders fast.',
+      'Clean, organized storage that keeps inventory staged, consolidated, and ready for seamless dispatch.',
     fullDesc:
-      'Whether you need short-term cargo consolidation before a flight or vessel departs, or ongoing inventory storage, STEDEX keeps your goods organized and protected. We check incoming stock, store pallets neatly, and prepare shipments for dispatch.',
+      'A seamless supply chain depends on steady ground staging between factory and freight. STEDEX stores pallets safely, consolidates multi-supplier cargo ahead of air or sea departures, and dispatches stock cleanly on demand.',
     iconName: 'Warehouse',
     imageKey: 'warehouseHub',
     cardTheme: 'white',
     benefits: [
-      'Clean, organized pallet racks and safe storage bays',
-      'Cargo consolidation and deconsolidation for air and sea shipments',
-      'Careful inward checks, labeling, and quick dispatch readiness',
-      'Flexible short-term staging and ongoing inventory storage plans',
+      'Clean, organized pallet racks and protected storage bays',
+      'Smooth cargo consolidation and deconsolidation for air and sea shipments',
+      'Systematic inward checks, labeling, and rapid dispatch readiness',
+      'Flexible short-term buffer staging and ongoing inventory storage',
     ],
   },
   {
@@ -130,17 +130,17 @@ export const SERVICES_DATA = [
     slug: 'road-transportation',
     title: 'Road & Port Transport',
     shortDesc:
-      'Reliable truck pickup and delivery connecting your factory or warehouse straight to airports and seaports.',
+      'Dependable truck links bridging your factory floor directly with airports, seaports, and distribution hubs.',
     fullDesc:
-      'Smooth air and sea freight depends on punctual ground transport. STEDEX runs dedicated full-truckload (FTL) and shared-load (PTL) vehicles to link your business directly with airports, container ports, and regional hubs.',
+      'Steady ground connections keep air and ocean schedules unbroken. STEDEX coordinates dedicated full-truckload (FTL) and shared-load (PTL) movements so cargo leaves your dock and reaches port or airport gates on time.',
     iconName: 'Truck',
     imageKey: 'heroTruck',
     cardTheme: 'soft-blue',
     benefits: [
-      'First-mile pickup from factories and warehouses to airports and seaports',
-      'Full trucks (FTL) and shared-load (PTL) options for regional routes',
-      'Scheduled dispatch timing aligned with flight and vessel cut-offs',
-      'Safe loading checks and weather-protected cargo transport',
+      'Punctual origin pickup connecting factories directly with air and sea gateways',
+      'Dedicated Full-Truckload (FTL) and Part-Truckload (PTL) options',
+      'Dispatch timing synchronized with flight departures and vessel cut-offs',
+      'Verified loading checks and weather-protected cargo transport',
     ],
   },
   {
@@ -148,17 +148,17 @@ export const SERVICES_DATA = [
     slug: 'freight-management',
     title: 'Freight Management',
     shortDesc:
-      'Complete shipping coordination—handling carrier bookings, route planning, and documentation in one place.',
+      'One accountable team coordinating carriers, route timing, paperwork, and port handoffs without friction.',
     fullDesc:
-      'Coordinating air carriers, ocean lines, and warehouses takes time. STEDEX manages the entire workflow under one accountable team—planning the best route, preparing shipping paperwork, and keeping you updated at every checkpoint.',
+      'Juggling separate brokers, truckers, and warehouses slows down your supply chain. STEDEX unifies air carriers, ocean lines, and storage under one steady desk—planning routes carefully and updating you at every checkpoint.',
     iconName: 'Route',
     imageKey: 'lastMile',
     cardTheme: 'white',
     benefits: [
-      'One team managing air, sea, storage, and ground transport together',
-      'Clear shipping documentation and smooth port/airport handoffs',
-      'Smart route planning to balance transit speed and shipping cost',
-      'Regular milestone updates from booking to final proof of delivery',
+      'Single-desk coordination linking air, sea, warehousing, and ground transit',
+      'Accurate shipping paperwork for smooth airport and port clearances',
+      'Balanced route planning that aligns transit speed with landed cost',
+      'Consistent milestone visibility from initial booking to proof of delivery',
     ],
   },
   {
@@ -166,50 +166,50 @@ export const SERVICES_DATA = [
     slug: 'customized-logistics',
     title: 'Customized Logistics',
     shortDesc:
-      'Shipping and storage plans built around your cargo size, industry rules, and delivery schedule.',
+      'Tailored air, sea, and storage workflows engineered around your recurring schedules and cargo profile.',
     fullDesc:
-      'Every business moves different freight. STEDEX creates custom air, sea, and warehousing combinations—whether you need recurring export dispatches, import buffer storage, or special handling for sensitive cargo.',
+      'Every supply chain runs on its own rhythm. STEDEX combines air freight, sea freight, and warehousing into steady, repeatable workflows—supporting scheduled export runs, import buffer stock, and specialized cargo care.',
     iconName: 'SlidersHorizontal',
     imageKey: 'warehouseHub',
     cardTheme: 'soft-blue',
     benefits: [
-      'Combined air, sea, and warehousing workflows tailored to your trade lanes',
-      'Recurring weekly or monthly export and import dispatch schedules',
-      'Custom packing, palletizing, and handling procedures',
-      'Direct planning with our Bangalore logistics specialists',
+      'Integrated air, sea, and storage routines built around your trade lanes',
+      'Reliable weekly or monthly export and import dispatch cadences',
+      'Custom packing, palletizing, and cargo handling procedures',
+      'Direct planning with dedicated international logistics specialists',
     ],
   },
 ];
 
 export const WHY_CHOOSE_DATA = [
   {
-    title: 'Air & Sea Expertise',
-    desc: 'Coordinated global air and ocean freight backed by disciplined carrier and port planning.',
+    title: 'Steady Execution',
+    desc: 'Disciplined air and ocean freight planning that keeps cargo moving without last-minute surprises.',
     iconName: 'ShieldCheck',
   },
   {
-    title: 'On-Time Dispatch',
-    desc: 'Realistic schedules aligned with flight departures, vessel cut-offs, and delivery deadlines.',
+    title: 'Schedule Discipline',
+    desc: 'Dispatch windows aligned tightly with flight departures, vessel cut-offs, and your production cycle.',
     iconName: 'Clock',
   },
   {
-    title: 'Clear Updates',
-    desc: 'Know where your cargo stands at every step—from warehouse pickup to final arrival.',
+    title: 'Unbroken Visibility',
+    desc: 'Clear, proactive status updates from factory pickup through warehouse staging to final handover.',
     iconName: 'MessageSquare',
   },
   {
-    title: 'Safe Storage & Handling',
-    desc: 'Clean warehousing and careful loading checks protect your goods before and during transit.',
+    title: 'Protected Storage',
+    desc: 'Organized warehousing and verified loading checks keep goods safe across every stage of transit.',
     iconName: 'Lock',
   },
   {
-    title: 'Flexible Cargo Scale',
-    desc: 'Ship single pallets, LCL shared containers, priority air cargo, or full FCL containers.',
+    title: 'Seamless Scalability',
+    desc: 'Move single pallets, shared LCL cargo, priority air freight, or full FCL containers as demand shifts.',
     iconName: 'Layers',
   },
   {
-    title: 'Dedicated Support',
-    desc: 'Talk directly to a responsive operations team in Bangalore that knows your shipments.',
+    title: 'One Accountable Desk',
+    desc: 'Direct access to responsive operations specialists who oversee your international routes end to end.',
     iconName: 'Headset',
   },
 ];
@@ -218,36 +218,36 @@ export const MILESTONES_DATA = [
   {
     number: '01',
     code: 'PICKUP',
-    title: 'We collect your cargo.',
+    title: 'Steady origin pickup.',
     description:
-      'Our ground team picks up goods from your factory, supplier, or warehouse and checks all shipping paperwork.',
+      'Our ground team collects cargo from your factory, supplier, or warehouse with verified shipping paperwork.',
     badge: 'Origin Pickup',
     threshold: 0.08,
   },
   {
     number: '02',
     code: 'WAREHOUSE',
-    title: 'We store & prepare it.',
+    title: 'Seamless hub staging.',
     description:
-      'Cargo is stored safely, packed on pallets, and consolidated cleanly for its scheduled flight or vessel.',
+      'Goods are inspected, stored cleanly on pallets, and consolidated ahead of flight or vessel cut-off.',
     badge: 'Hub Staging',
     threshold: 0.36,
   },
   {
     number: '03',
     code: 'AIR & SEA FREIGHT',
-    title: 'We move it globally.',
+    title: 'Reliable global transit.',
     description:
-      'Shipments travel smoothly via priority air freight or FCL/LCL sea freight across major international trade routes.',
+      'Consignments move steadily across international corridors via priority air cargo or FCL/LCL sea freight.',
     badge: 'Global Transit',
     threshold: 0.64,
   },
   {
     number: '04',
     code: 'DELIVERY',
-    title: 'We deliver to destination.',
+    title: 'Verified final handover.',
     description:
-      'Cargo clears port/airport handoffs and arrives safely at its final destination with verified proof of delivery.',
+      'Cargo clears airport or port handoffs smoothly and arrives at destination on schedule with proof of delivery.',
     badge: 'Delivered Safely',
     threshold: 0.9,
   },
